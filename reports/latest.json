@@ -1,8 +1,8 @@
 {
-  "timestamp_utc": "2026-11-28T20:55:25.899061+00:00",
-  "date_ufa": "2026-11-29",
+  "timestamp_utc": "2026-11-29T21:18:16.600060+00:00",
+  "date_ufa": "2026-11-30",
   "base": "https://spk-effa.ru",
-  "time_ufa": "2026-11-29T01:55:25.899061+05:00",
+  "time_ufa": "2026-11-30T02:18:16.600060+05:00",
   "checks": {
     "dns": "ok",
     "https_certificate": "ok",
@@ -46,14 +46,14 @@
       "redirected_to": null
     },
     {
-      "url": "https://spk-effa.ru/blank/obyekty.html",
+      "url": "https://spk-effa.ru/veksa/ep-20.html",
       "status": "ok",
       "http_status": 200,
       "title_present": true,
       "h1_present": true,
       "h1_matches_known_product": null,
       "redirected_to": null,
-      "product_title": "Реализованные объекты Blank",
+      "product_title": "VEKSA EP 20",
       "breadcrumbs": true,
       "images": [
         {
@@ -62,6 +62,13 @@
           "complete": true,
           "loaded": true,
           "lazy": false
+        },
+        {
+          "url": "https://spk-effa.ru/img/products/Veksa-floor.jpg",
+          "alt_present": true,
+          "complete": true,
+          "loaded": true,
+          "lazy": true
         },
         {
           "url": "https://spk-effa.ru/img/logo-spk-effa-mark.svg",
@@ -74,7 +81,9 @@
       "description_present": true,
       "specification_present": true,
       "price_signal_present": false,
-      "cta_types": [],
+      "cta_types": [
+        "КП/расчёт"
+      ],
       "warnings": [
         "Изображение без содержательного alt",
         "Изображение без содержательного alt"
@@ -151,18 +160,18 @@
       "truncated": true
     },
     {
-      "url": "https://spk-effa.ru/blank/index.html",
-      "status": "ok",
-      "http_status": 200,
-      "final_url": "https://spk-effa.ru/blank/index.html",
-      "content_type": "text/html",
-      "truncated": true
-    },
-    {
       "url": "https://spk-effa.ru/blank/mio.html",
       "status": "ok",
       "http_status": 200,
       "final_url": "https://spk-effa.ru/blank/mio.html",
+      "content_type": "text/html",
+      "truncated": true
+    },
+    {
+      "url": "https://spk-effa.ru/blank/obyekty.html",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://spk-effa.ru/blank/obyekty.html",
       "content_type": "text/html",
       "truncated": true
     },
@@ -303,22 +312,6 @@
       "truncated": true
     },
     {
-      "url": "https://spk-effa.ru/ognezaschita/obyekty.html",
-      "status": "ok",
-      "http_status": 200,
-      "final_url": "https://spk-effa.ru/ognezaschita/obyekty.html",
-      "content_type": "text/html",
-      "truncated": true
-    },
-    {
-      "url": "https://spk-effa.ru/ognezaschita/sistemy-akz-ogz.html",
-      "status": "ok",
-      "http_status": 200,
-      "final_url": "https://spk-effa.ru/ognezaschita/sistemy-akz-ogz.html",
-      "content_type": "text/html",
-      "truncated": true
-    },
-    {
       "url": "https://spk-effa.ru/privacy.html",
       "status": "ok",
       "http_status": 200,
@@ -331,14 +324,6 @@
       "status": "ok",
       "http_status": 200,
       "final_url": "https://spk-effa.ru/raschet.html",
-      "content_type": "text/html",
-      "truncated": true
-    },
-    {
-      "url": "https://spk-effa.ru/veksa/ep-20.html",
-      "status": "ok",
-      "http_status": 200,
-      "final_url": "https://spk-effa.ru/veksa/ep-20.html",
       "content_type": "text/html",
       "truncated": true
     },
@@ -421,6 +406,15 @@
   ],
   "pdfs": [
     {
+      "url": "https://spk-effa.ru/docs/veksa/VEKSA_EP_20.pdf",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://spk-effa.ru/docs/veksa/VEKSA_EP_20.pdf",
+      "content_type": "application/pdf",
+      "bytes": 218096,
+      "pages": 4
+    },
+    {
       "url": "https://spk-effa.ru/docs/veksa/VEKSA_EP_21.pdf",
       "status": "ok",
       "http_status": 200,
@@ -433,76 +427,76 @@
   "search": [
     {
       "engine": "Bing",
-      "query": "\"Реализованные объекты Blank\"",
+      "query": "\"VEKSA EP 20\"",
       "settings": {
         "setlang": "ru-RU"
       },
       "status": "unverified",
-      "target_path": "/blank/obyekty.html",
+      "target_path": "/veksa/ep-20.html",
       "exact_product_position": null,
       "domain_positions": [],
       "reason": "Недостаточно распознанных органических результатов (другая разметка или блокировка)"
     },
     {
       "engine": "Bing",
-      "query": "\"Реализованные объекты Blank\" spk-effa.ru",
+      "query": "\"VEKSA EP 20\" spk-effa.ru",
       "settings": {
         "setlang": "ru-RU"
       },
       "status": "unverified",
-      "target_path": "/blank/obyekty.html",
+      "target_path": "/veksa/ep-20.html",
       "exact_product_position": null,
       "domain_positions": [],
       "reason": "Недостаточно распознанных органических результатов (другая разметка или блокировка)"
     },
     {
       "engine": "Google",
-      "query": "\"Реализованные объекты Blank\"",
+      "query": "\"VEKSA EP 20\"",
       "settings": {
         "hl": "ru",
         "gl": "ru",
         "num": "10"
       },
       "status": "unverified",
-      "target_path": "/blank/obyekty.html",
+      "target_path": "/veksa/ep-20.html",
       "exact_product_position": null,
       "domain_positions": [],
       "reason": "Недостаточно распознанных органических результатов (другая разметка или блокировка)"
     },
     {
       "engine": "Google",
-      "query": "\"Реализованные объекты Blank\" spk-effa.ru",
+      "query": "\"VEKSA EP 20\" spk-effa.ru",
       "settings": {
         "hl": "ru",
         "gl": "ru",
         "num": "10"
       },
       "status": "unverified",
-      "target_path": "/blank/obyekty.html",
+      "target_path": "/veksa/ep-20.html",
       "exact_product_position": null,
       "domain_positions": [],
       "reason": "Недостаточно распознанных органических результатов (другая разметка или блокировка)"
     },
     {
       "engine": "Яндекс",
-      "query": "\"Реализованные объекты Blank\"",
+      "query": "\"VEKSA EP 20\"",
       "settings": {
         "lr": "172"
       },
       "status": "unverified",
-      "target_path": "/blank/obyekty.html",
+      "target_path": "/veksa/ep-20.html",
       "exact_product_position": null,
       "domain_positions": [],
       "reason": "HTTP 302"
     },
     {
       "engine": "Яндекс",
-      "query": "\"Реализованные объекты Blank\" spk-effa.ru",
+      "query": "\"VEKSA EP 20\" spk-effa.ru",
       "settings": {
         "lr": "172"
       },
       "status": "unverified",
-      "target_path": "/blank/obyekty.html",
+      "target_path": "/veksa/ep-20.html",
       "exact_product_position": null,
       "domain_positions": [],
       "reason": "HTTP 302"
@@ -510,8 +504,8 @@
   ],
   "selected_products": [
     {
-      "name": "Реализованные объекты Blank",
-      "url": "https://spk-effa.ru/blank/obyekty.html"
+      "name": "VEKSA EP 20",
+      "url": "https://spk-effa.ru/veksa/ep-20.html"
     },
     {
       "name": "VEKSA EP 21",
@@ -519,9 +513,9 @@
     }
   ],
   "control_product": {
-    "name": "Реализованные объекты Blank",
-    "url": "https://spk-effa.ru/blank/obyekty.html",
-    "consecutive_runs": 2,
+    "name": "VEKSA EP 20",
+    "url": "https://spk-effa.ru/veksa/ep-20.html",
+    "consecutive_runs": 1,
     "source": "live_catalog"
   },
   "catalog_candidates_found": 28,
@@ -642,42 +636,42 @@
     "serp": [
       {
         "engine": "Bing",
-        "query": "\"Реализованные объекты Blank\"",
+        "query": "\"VEKSA EP 20\"",
         "old_position": null,
         "new_position": null,
         "change": null
       },
       {
         "engine": "Bing",
-        "query": "\"Реализованные объекты Blank\" spk-effa.ru",
+        "query": "\"VEKSA EP 20\" spk-effa.ru",
         "old_position": null,
         "new_position": null,
         "change": null
       },
       {
         "engine": "Google",
-        "query": "\"Реализованные объекты Blank\"",
+        "query": "\"VEKSA EP 20\"",
         "old_position": null,
         "new_position": null,
         "change": null
       },
       {
         "engine": "Google",
-        "query": "\"Реализованные объекты Blank\" spk-effa.ru",
+        "query": "\"VEKSA EP 20\" spk-effa.ru",
         "old_position": null,
         "new_position": null,
         "change": null
       },
       {
         "engine": "Яндекс",
-        "query": "\"Реализованные объекты Blank\"",
+        "query": "\"VEKSA EP 20\"",
         "old_position": null,
         "new_position": null,
         "change": null
       },
       {
         "engine": "Яндекс",
-        "query": "\"Реализованные объекты Blank\" spk-effa.ru",
+        "query": "\"VEKSA EP 20\" spk-effa.ru",
         "old_position": null,
         "new_position": null,
         "change": null
