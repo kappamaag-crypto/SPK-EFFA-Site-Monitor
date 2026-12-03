@@ -1,6 +1,6 @@
-# QA-аудит spk-effa.ru — 2026-12-02
+# QA-аудит spk-effa.ru — 2026-12-03
 
-Время Уфа: 2026-12-02T16:49:30.820324+05:00 (UTC+5)
+Время Уфа: 2026-12-03T20:52:51.940252+05:00 (UTC+5)
 Страницы: успешно 6/6; подтверждённые HTTP/PDF-ошибки: 0; непроверено: 8.
 
 ## Проверенные страницы
@@ -9,16 +9,17 @@
 - https://spk-effa.ru/ognezaschita/ — ok (HTTP 200)
 - https://spk-effa.ru/veksa/ — ok (HTTP 200)
 - https://spk-effa.ru/blank/sistemy-pokrytiy.html — ok (HTTP 200)
-- https://spk-effa.ru/veksa/primenenie.html — ok (HTTP 200)
+- https://spk-effa.ru/blank/dtm.html — ok (HTTP 200)
 
 ## Выбранные товары (ротация)
 - Системы покрытий Blank — https://spk-effa.ru/blank/sistemy-pokrytiy.html; H1: True; совпадение H1: None; описание: True; характеристики: True; ценовой признак: False; CTA: не обнаружены
-- Области применения — https://spk-effa.ru/veksa/primenenie.html; H1: True; совпадение H1: None; описание: True; характеристики: False; ценовой признак: False; CTA: не обнаружены
+- Blank DTM — https://spk-effa.ru/blank/dtm.html; H1: True; совпадение H1: None; описание: True; характеристики: True; ценовой признак: False; CTA: КП/расчёт
 
 ## PDF
+- https://spk-effa.ru/docs/blank/Blank_DTM.pdf — ok; HTTP 200; страницы: 5; тип: application/pdf
 
 ## Поисковая видимость: Bing, Google, Яндекс
-Случайный контрольный товар: **Системы покрытий Blank** — https://spk-effa.ru/blank/sistemy-pokrytiy.html (проверка 1/2); кандидатов каталога: 28.
+Случайный контрольный товар: **Системы покрытий Blank** — https://spk-effa.ru/blank/sistemy-pokrytiy.html (проверка 2/2); кандидатов каталога: 28.
 - **Bing** `"Системы покрытий Blank"` — unverified; позиция карточки: не установлена; другие страницы домена: []; ограничение: Недостаточно распознанных органических результатов (другая разметка или блокировка)
 - **Bing** `"Системы покрытий Blank" spk-effa.ru` — unverified; позиция карточки: не установлена; другие страницы домена: []; ограничение: Недостаточно распознанных органических результатов (другая разметка или блокировка)
 - **Google** `"Системы покрытий Blank"` — unverified; позиция карточки: не установлена; другие страницы домена: []; ограничение: Недостаточно распознанных органических результатов (другая разметка или блокировка)
@@ -57,7 +58,7 @@
 
 ## Предупреждения
 - https://spk-effa.ru/blank/sistemy-pokrytiy.html: Изображение без содержательного alt
-- https://spk-effa.ru/veksa/primenenie.html: Изображение без содержательного alt
+- https://spk-effa.ru/blank/dtm.html: Изображение без содержательного alt
 
 ## Ограничения и непроверенные элементы
 - Достоверность позиций ограничена публичной выдачей: регион и разметка могут меняться.

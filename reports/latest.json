@@ -1,8 +1,8 @@
 {
-  "timestamp_utc": "2026-12-02T11:49:30.820324+00:00",
-  "date_ufa": "2026-12-02",
+  "timestamp_utc": "2026-12-03T15:52:51.940252+00:00",
+  "date_ufa": "2026-12-03",
   "base": "https://spk-effa.ru",
-  "time_ufa": "2026-12-02T16:49:30.820324+05:00",
+  "time_ufa": "2026-12-03T20:52:51.940252+05:00",
   "checks": {
     "dns": "ok",
     "https_certificate": "ok",
@@ -81,14 +81,14 @@
       ]
     },
     {
-      "url": "https://spk-effa.ru/veksa/primenenie.html",
+      "url": "https://spk-effa.ru/blank/dtm.html",
       "status": "ok",
       "http_status": 200,
       "title_present": true,
       "h1_present": true,
       "h1_matches_known_product": null,
       "redirected_to": null,
-      "product_title": "Области применения",
+      "product_title": "Blank DTM",
       "breadcrumbs": true,
       "images": [
         {
@@ -99,6 +99,13 @@
           "lazy": false
         },
         {
+          "url": "https://spk-effa.ru/img/products/Blank%20DTM.jpg",
+          "alt_present": true,
+          "complete": true,
+          "loaded": true,
+          "lazy": true
+        },
+        {
           "url": "https://spk-effa.ru/img/logo-spk-effa-mark.svg",
           "alt_present": false,
           "complete": true,
@@ -107,9 +114,11 @@
         }
       ],
       "description_present": true,
-      "specification_present": false,
+      "specification_present": true,
       "price_signal_present": false,
-      "cta_types": [],
+      "cta_types": [
+        "КП/расчёт"
+      ],
       "warnings": [
         "Изображение без содержательного alt",
         "Изображение без содержательного alt"
@@ -117,14 +126,6 @@
     }
   ],
   "links": [
-    {
-      "url": "https://spk-effa.ru/blank/dtm.html",
-      "status": "ok",
-      "http_status": 200,
-      "final_url": "https://spk-effa.ru/blank/dtm.html",
-      "content_type": "text/html",
-      "truncated": true
-    },
     {
       "url": "https://spk-effa.ru/blank/finish.html",
       "status": "ok",
@@ -334,14 +335,6 @@
       "truncated": true
     },
     {
-      "url": "https://spk-effa.ru/veksa/index.html",
-      "status": "ok",
-      "http_status": 200,
-      "final_url": "https://spk-effa.ru/veksa/index.html",
-      "content_type": "text/html",
-      "truncated": true
-    },
-    {
       "url": "https://spk-effa.ru/veksa/ispytaniya.html",
       "status": "ok",
       "http_status": 200,
@@ -362,6 +355,14 @@
       "status": "ok",
       "http_status": 200,
       "final_url": "https://spk-effa.ru/veksa/pr-10.html",
+      "content_type": "text/html",
+      "truncated": true
+    },
+    {
+      "url": "https://spk-effa.ru/veksa/primenenie.html",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://spk-effa.ru/veksa/primenenie.html",
       "content_type": "text/html",
       "truncated": true
     },
@@ -402,7 +403,17 @@
       "reason": "Небезопасный или неподтверждённый редирект"
     }
   ],
-  "pdfs": [],
+  "pdfs": [
+    {
+      "url": "https://spk-effa.ru/docs/blank/Blank_DTM.pdf",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://spk-effa.ru/docs/blank/Blank_DTM.pdf",
+      "content_type": "application/pdf",
+      "bytes": 1035267,
+      "pages": 5
+    }
+  ],
   "search": [
     {
       "engine": "Bing",
@@ -487,14 +498,14 @@
       "url": "https://spk-effa.ru/blank/sistemy-pokrytiy.html"
     },
     {
-      "name": "Области применения",
-      "url": "https://spk-effa.ru/veksa/primenenie.html"
+      "name": "Blank DTM",
+      "url": "https://spk-effa.ru/blank/dtm.html"
     }
   ],
   "control_product": {
     "name": "Системы покрытий Blank",
     "url": "https://spk-effa.ru/blank/sistemy-pokrytiy.html",
-    "consecutive_runs": 1,
+    "consecutive_runs": 2,
     "source": "live_catalog"
   },
   "catalog_candidates_found": 28,
