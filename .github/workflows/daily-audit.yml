@@ -17,8 +17,8 @@ on:
   workflow_dispatch:
   schedule:
     # Staggered primary + fallback, Ufa UTC+05:00. GitHub may delay or drop scheduled runs.
-    - cron: '17 13 * * *' # Primary: 18:17 Ufa; avoid top-of-hour congestion
-    - cron: '17 16 * * *' # Fallback: 21:17 Ufa; skip if today's report exists
+    - cron: '17 7 * * *' # Primary: 12:17 Ufa; avoid top-of-hour congestion
+    - cron: '17 10 * * *' # Fallback: 15:17 Ufa; skip if today's report exists
 permissions:
   contents: write # Write only sanitized reports through GITHUB_TOKEN; no PAT/API keys.
 concurrency:
