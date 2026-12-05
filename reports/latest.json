@@ -1,8 +1,8 @@
 {
-  "timestamp_utc": "2026-12-03T15:52:51.940252+00:00",
-  "date_ufa": "2026-12-03",
+  "timestamp_utc": "2026-12-05T16:23:46.129539+00:00",
+  "date_ufa": "2026-12-05",
   "base": "https://spk-effa.ru",
-  "time_ufa": "2026-12-03T20:52:51.940252+05:00",
+  "time_ufa": "2026-12-05T21:23:46.129539+05:00",
   "checks": {
     "dns": "ok",
     "https_certificate": "ok",
@@ -46,14 +46,58 @@
       "redirected_to": null
     },
     {
-      "url": "https://spk-effa.ru/blank/sistemy-pokrytiy.html",
+      "url": "https://spk-effa.ru/ognezaschita/effa-a-01.html",
+      "status": "ok",
+      "http_status": 200,
+      "title_present": true,
+      "h1_present": true,
+      "h1_matches_known_product": true,
+      "redirected_to": null,
+      "product_title": "ЭФФА А-01",
+      "breadcrumbs": true,
+      "images": [
+        {
+          "url": "https://spk-effa.ru/img/logo-spk-effa-mark.svg",
+          "alt_present": false,
+          "complete": true,
+          "loaded": true,
+          "lazy": false
+        },
+        {
+          "url": "https://spk-effa.ru/img/products/%D0%AD%D0%A4%D0%A4%D0%90_%D0%90-01.jpg",
+          "alt_present": true,
+          "complete": true,
+          "loaded": true,
+          "lazy": true
+        },
+        {
+          "url": "https://spk-effa.ru/img/logo-spk-effa-mark.svg",
+          "alt_present": false,
+          "complete": true,
+          "loaded": true,
+          "lazy": false
+        }
+      ],
+      "description_present": true,
+      "specification_present": true,
+      "price_signal_present": false,
+      "cta_types": [
+        "КП/расчёт"
+      ],
+      "warnings": [
+        "Изображение без содержательного alt",
+        "Изображение без содержательного alt"
+      ]
+    },
+    {
+      "url": "https://spk-effa.ru/blank/obyekty.html",
       "status": "ok",
       "http_status": 200,
       "title_present": true,
       "h1_present": true,
       "h1_matches_known_product": null,
       "redirected_to": null,
-      "product_title": "Системы покрытий Blank",
+      "product_title": "Реализованные объекты Blank",
       "breadcrumbs": true,
       "images": [
         {
@@ -79,53 +123,17 @@
         "Изображение без содержательного alt",
         "Изображение без содержательного alt"
       ]
-    },
+    }
+  ],
+  "links": [
     {
       "url": "https://spk-effa.ru/blank/dtm.html",
       "status": "ok",
       "http_status": 200,
-      "title_present": true,
-      "h1_present": true,
-      "h1_matches_known_product": null,
-      "redirected_to": null,
-      "product_title": "Blank DTM",
-      "breadcrumbs": true,
-      "images": [
-        {
-          "url": "https://spk-effa.ru/img/logo-spk-effa-mark.svg",
-          "alt_present": false,
-          "complete": true,
-          "loaded": true,
-          "lazy": false
-        },
-        {
-          "url": "https://spk-effa.ru/img/products/Blank%20DTM.jpg",
-          "alt_present": true,
-          "complete": true,
-          "loaded": true,
-          "lazy": true
-        },
-        {
-          "url": "https://spk-effa.ru/img/logo-spk-effa-mark.svg",
-          "alt_present": false,
-          "complete": true,
-          "loaded": true,
-          "lazy": false
-        }
-      ],
-      "description_present": true,
-      "specification_present": true,
-      "price_signal_present": false,
-      "cta_types": [
-        "КП/расчёт"
-      ],
-      "warnings": [
-        "Изображение без содержательного alt",
-        "Изображение без содержательного alt"
-      ]
-    }
-  ],
-  "links": [
+      "final_url": "https://spk-effa.ru/blank/dtm.html",
+      "content_type": "text/html",
+      "truncated": true
+    },
     {
       "url": "https://spk-effa.ru/blank/finish.html",
       "status": "ok",
@@ -159,18 +167,18 @@
       "truncated": true
     },
     {
-      "url": "https://spk-effa.ru/blank/obyekty.html",
-      "status": "ok",
-      "http_status": 200,
-      "final_url": "https://spk-effa.ru/blank/obyekty.html",
-      "content_type": "text/html",
-      "truncated": true
-    },
-    {
       "url": "https://spk-effa.ru/blank/one.html",
       "status": "ok",
       "http_status": 200,
       "final_url": "https://spk-effa.ru/blank/one.html",
+      "content_type": "text/html",
+      "truncated": true
+    },
+    {
+      "url": "https://spk-effa.ru/blank/sistemy-pokrytiy.html",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://spk-effa.ru/blank/sistemy-pokrytiy.html",
       "content_type": "text/html",
       "truncated": true
     },
@@ -203,14 +211,6 @@
       "status": "ok",
       "http_status": 200,
       "final_url": "https://spk-effa.ru/blank/zinc.html",
-      "content_type": "text/html",
-      "truncated": true
-    },
-    {
-      "url": "https://spk-effa.ru/index.html",
-      "status": "ok",
-      "http_status": 200,
-      "final_url": "https://spk-effa.ru/index.html",
       "content_type": "text/html",
       "truncated": true
     },
@@ -255,14 +255,6 @@
       "truncated": true
     },
     {
-      "url": "https://spk-effa.ru/ognezaschita/effa-a-01.html",
-      "status": "ok",
-      "http_status": 200,
-      "final_url": "https://spk-effa.ru/ognezaschita/effa-a-01.html",
-      "content_type": "text/html",
-      "truncated": true
-    },
-    {
       "url": "https://spk-effa.ru/ognezaschita/effa-ep-150.html",
       "status": "ok",
       "http_status": 200,
@@ -303,10 +295,42 @@
       "truncated": true
     },
     {
+      "url": "https://spk-effa.ru/ognezaschita/index.html",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://spk-effa.ru/ognezaschita/index.html",
+      "content_type": "text/html",
+      "truncated": true
+    },
+    {
+      "url": "https://spk-effa.ru/ognezaschita/obyekty.html",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://spk-effa.ru/ognezaschita/obyekty.html",
+      "content_type": "text/html",
+      "truncated": true
+    },
+    {
+      "url": "https://spk-effa.ru/ognezaschita/sistemy-akz-ogz.html",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://spk-effa.ru/ognezaschita/sistemy-akz-ogz.html",
+      "content_type": "text/html",
+      "truncated": true
+    },
+    {
       "url": "https://spk-effa.ru/privacy.html",
       "status": "ok",
       "http_status": 200,
       "final_url": "https://spk-effa.ru/privacy.html",
+      "content_type": "text/html",
+      "truncated": true
+    },
+    {
+      "url": "https://spk-effa.ru/ptm/",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://spk-effa.ru/ptm/",
       "content_type": "text/html",
       "truncated": true
     },
@@ -405,88 +429,88 @@
   ],
   "pdfs": [
     {
-      "url": "https://spk-effa.ru/docs/blank/Blank_DTM.pdf",
+      "url": "https://spk-effa.ru/docs/effa/EFFA_A-01.pdf",
       "status": "ok",
       "http_status": 200,
-      "final_url": "https://spk-effa.ru/docs/blank/Blank_DTM.pdf",
+      "final_url": "https://spk-effa.ru/docs/effa/EFFA_A-01.pdf",
       "content_type": "application/pdf",
-      "bytes": 1035267,
-      "pages": 5
+      "bytes": 59186,
+      "pages": 1
     }
   ],
   "search": [
     {
       "engine": "Bing",
-      "query": "\"Системы покрытий Blank\"",
+      "query": "\"ЭФФА А-01\"",
       "settings": {
         "setlang": "ru-RU"
       },
       "status": "unverified",
-      "target_path": "/blank/sistemy-pokrytiy.html",
+      "target_path": "/ognezaschita/effa-a-01.html",
       "exact_product_position": null,
       "domain_positions": [],
       "reason": "Недостаточно распознанных органических результатов (другая разметка или блокировка)"
     },
     {
       "engine": "Bing",
-      "query": "\"Системы покрытий Blank\" spk-effa.ru",
+      "query": "\"ЭФФА А-01\" spk-effa.ru",
       "settings": {
         "setlang": "ru-RU"
       },
       "status": "unverified",
-      "target_path": "/blank/sistemy-pokrytiy.html",
+      "target_path": "/ognezaschita/effa-a-01.html",
       "exact_product_position": null,
       "domain_positions": [],
       "reason": "Недостаточно распознанных органических результатов (другая разметка или блокировка)"
     },
     {
       "engine": "Google",
-      "query": "\"Системы покрытий Blank\"",
+      "query": "\"ЭФФА А-01\"",
       "settings": {
         "hl": "ru",
         "gl": "ru",
         "num": "10"
       },
       "status": "unverified",
-      "target_path": "/blank/sistemy-pokrytiy.html",
+      "target_path": "/ognezaschita/effa-a-01.html",
       "exact_product_position": null,
       "domain_positions": [],
       "reason": "Недостаточно распознанных органических результатов (другая разметка или блокировка)"
     },
     {
       "engine": "Google",
-      "query": "\"Системы покрытий Blank\" spk-effa.ru",
+      "query": "\"ЭФФА А-01\" spk-effa.ru",
       "settings": {
         "hl": "ru",
         "gl": "ru",
         "num": "10"
       },
       "status": "unverified",
-      "target_path": "/blank/sistemy-pokrytiy.html",
+      "target_path": "/ognezaschita/effa-a-01.html",
       "exact_product_position": null,
       "domain_positions": [],
       "reason": "Недостаточно распознанных органических результатов (другая разметка или блокировка)"
     },
     {
       "engine": "Яндекс",
-      "query": "\"Системы покрытий Blank\"",
+      "query": "\"ЭФФА А-01\"",
       "settings": {
         "lr": "172"
       },
       "status": "unverified",
-      "target_path": "/blank/sistemy-pokrytiy.html",
+      "target_path": "/ognezaschita/effa-a-01.html",
       "exact_product_position": null,
       "domain_positions": [],
       "reason": "HTTP 302"
     },
     {
       "engine": "Яндекс",
-      "query": "\"Системы покрытий Blank\" spk-effa.ru",
+      "query": "\"ЭФФА А-01\" spk-effa.ru",
       "settings": {
         "lr": "172"
       },
       "status": "unverified",
-      "target_path": "/blank/sistemy-pokrytiy.html",
+      "target_path": "/ognezaschita/effa-a-01.html",
       "exact_product_position": null,
       "domain_positions": [],
       "reason": "HTTP 302"
@@ -494,18 +518,18 @@
   ],
   "selected_products": [
     {
-      "name": "Системы покрытий Blank",
-      "url": "https://spk-effa.ru/blank/sistemy-pokrytiy.html"
+      "name": "ЭФФА А-01",
+      "url": "https://spk-effa.ru/ognezaschita/effa-a-01.html"
     },
     {
-      "name": "Blank DTM",
-      "url": "https://spk-effa.ru/blank/dtm.html"
+      "name": "Реализованные объекты Blank",
+      "url": "https://spk-effa.ru/blank/obyekty.html"
     }
   ],
   "control_product": {
-    "name": "Системы покрытий Blank",
-    "url": "https://spk-effa.ru/blank/sistemy-pokrytiy.html",
-    "consecutive_runs": 2,
+    "name": "ЭФФА А-01",
+    "url": "https://spk-effa.ru/ognezaschita/effa-a-01.html",
+    "consecutive_runs": 1,
     "source": "live_catalog"
   },
   "catalog_candidates_found": 28,
@@ -626,42 +650,42 @@
     "serp": [
       {
         "engine": "Bing",
-        "query": "\"Системы покрытий Blank\"",
+        "query": "\"ЭФФА А-01\"",
         "old_position": null,
         "new_position": null,
         "change": null
       },
       {
         "engine": "Bing",
-        "query": "\"Системы покрытий Blank\" spk-effa.ru",
+        "query": "\"ЭФФА А-01\" spk-effa.ru",
         "old_position": null,
         "new_position": null,
         "change": null
       },
       {
         "engine": "Google",
-        "query": "\"Системы покрытий Blank\"",
+        "query": "\"ЭФФА А-01\"",
         "old_position": null,
         "new_position": null,
         "change": null
       },
       {
         "engine": "Google",
-        "query": "\"Системы покрытий Blank\" spk-effa.ru",
+        "query": "\"ЭФФА А-01\" spk-effa.ru",
         "old_position": null,
         "new_position": null,
         "change": null
       },
       {
         "engine": "Яндекс",
-        "query": "\"Системы покрытий Blank\"",
+        "query": "\"ЭФФА А-01\"",
         "old_position": null,
         "new_position": null,
         "change": null
       },
       {
         "engine": "Яндекс",
-        "query": "\"Системы покрытий Blank\" spk-effa.ru",
+        "query": "\"ЭФФА А-01\" spk-effa.ru",
         "old_position": null,
         "new_position": null,
         "change": null
