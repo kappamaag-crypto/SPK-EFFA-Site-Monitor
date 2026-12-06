@@ -1,8 +1,8 @@
 {
-  "timestamp_utc": "2026-12-05T16:23:46.129539+00:00",
-  "date_ufa": "2026-12-05",
+  "timestamp_utc": "2026-12-06T16:23:51.716267+00:00",
+  "date_ufa": "2026-12-06",
   "base": "https://spk-effa.ru",
-  "time_ufa": "2026-12-05T21:23:46.129539+05:00",
+  "time_ufa": "2026-12-06T21:23:51.716267+05:00",
   "checks": {
     "dns": "ok",
     "https_certificate": "ok",
@@ -529,7 +529,7 @@
   "control_product": {
     "name": "ЭФФА А-01",
     "url": "https://spk-effa.ru/ognezaschita/effa-a-01.html",
-    "consecutive_runs": 1,
+    "consecutive_runs": 2,
     "source": "live_catalog"
   },
   "catalog_candidates_found": 28,
