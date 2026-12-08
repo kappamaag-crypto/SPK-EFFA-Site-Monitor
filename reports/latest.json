@@ -1,12 +1,12 @@
 {
-  "timestamp_utc": "2026-12-07T20:47:51.180157+00:00",
-  "date_ufa": "2026-12-08",
+  "timestamp_utc": "2026-12-08T19:31:58.137312+00:00",
+  "date_ufa": "2026-12-09",
   "base": "https://spk-effa.ru",
-  "time_ufa": "2026-12-08T01:47:51.180157+05:00",
+  "time_ufa": "2026-12-09T00:31:58.137312+05:00",
   "checks": {
     "dns": "ok",
     "https_certificate": "ok",
-    "certificate_expires_utc": "2027-01-07T00:43:50+00:00"
+    "certificate_expires_utc": "2027-03-08T11:42:21+00:00"
   },
   "pages": [
     {
@@ -523,7 +523,7 @@
   "control_product": {
     "name": "Blank DTM",
     "url": "https://spk-effa.ru/blank/dtm.html",
-    "consecutive_runs": 1,
+    "consecutive_runs": 2,
     "source": "live_catalog"
   },
   "catalog_candidates_found": 28,
