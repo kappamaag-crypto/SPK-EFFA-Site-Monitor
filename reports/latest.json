@@ -1,8 +1,8 @@
 {
-  "timestamp_utc": "2026-12-09T22:28:20.673254+00:00",
-  "date_ufa": "2026-12-10",
+  "timestamp_utc": "2026-12-11T00:12:27.164669+00:00",
+  "date_ufa": "2026-12-11",
   "base": "https://spk-effa.ru",
-  "time_ufa": "2026-12-10T03:28:20.673254+05:00",
+  "time_ufa": "2026-12-11T05:12:27.164669+05:00",
   "checks": {
     "dns": "ok",
     "https_certificate": "ok",
@@ -90,14 +90,14 @@
       ]
     },
     {
-      "url": "https://spk-effa.ru/veksa/ispytaniya.html",
+      "url": "https://spk-effa.ru/blank/finish.html",
       "status": "ok",
       "http_status": 200,
       "title_present": true,
       "h1_present": true,
-      "h1_matches_known_product": null,
+      "h1_matches_known_product": true,
       "redirected_to": null,
-      "product_title": "Протокол испытаний",
+      "product_title": "Blank Finish",
       "breadcrumbs": true,
       "images": [
         {
@@ -106,6 +106,13 @@
           "complete": true,
           "loaded": true,
           "lazy": false
+        },
+        {
+          "url": "https://spk-effa.ru/img/products/Blank%20FINISH.jpg",
+          "alt_present": true,
+          "complete": true,
+          "loaded": true,
+          "lazy": true
         },
         {
           "url": "https://spk-effa.ru/img/logo-spk-effa-mark.svg",
@@ -118,7 +125,9 @@
       "description_present": true,
       "specification_present": true,
       "price_signal_present": false,
-      "cta_types": [],
+      "cta_types": [
+        "КП/расчёт"
+      ],
       "warnings": [
         "Изображение без содержательного alt",
         "Изображение без содержательного alt"
@@ -131,14 +140,6 @@
       "status": "ok",
       "http_status": 200,
       "final_url": "https://spk-effa.ru/blank/dtm.html",
-      "content_type": "text/html",
-      "truncated": true
-    },
-    {
-      "url": "https://spk-effa.ru/blank/finish.html",
-      "status": "ok",
-      "http_status": 200,
-      "final_url": "https://spk-effa.ru/blank/finish.html",
       "content_type": "text/html",
       "truncated": true
     },
@@ -211,14 +212,6 @@
       "status": "ok",
       "http_status": 200,
       "final_url": "https://spk-effa.ru/blank/zinc.html",
-      "content_type": "text/html",
-      "truncated": true
-    },
-    {
-      "url": "https://spk-effa.ru/index.html",
-      "status": "ok",
-      "http_status": 200,
-      "final_url": "https://spk-effa.ru/index.html",
       "content_type": "text/html",
       "truncated": true
     },
@@ -351,10 +344,10 @@
       "truncated": true
     },
     {
-      "url": "https://spk-effa.ru/veksa/index.html",
+      "url": "https://spk-effa.ru/veksa/ispytaniya.html",
       "status": "ok",
       "http_status": 200,
-      "final_url": "https://spk-effa.ru/veksa/index.html",
+      "final_url": "https://spk-effa.ru/veksa/ispytaniya.html",
       "content_type": "text/html",
       "truncated": true
     },
@@ -420,6 +413,15 @@
     }
   ],
   "pdfs": [
+    {
+      "url": "https://spk-effa.ru/docs/blank/Blank_Finish.pdf",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://spk-effa.ru/docs/blank/Blank_Finish.pdf",
+      "content_type": "application/pdf",
+      "bytes": 845799,
+      "pages": 4
+    },
     {
       "url": "https://spk-effa.ru/docs/blank/Blank_One.pdf",
       "status": "ok",
@@ -514,14 +516,14 @@
       "url": "https://spk-effa.ru/blank/one.html"
     },
     {
-      "name": "Протокол испытаний",
-      "url": "https://spk-effa.ru/veksa/ispytaniya.html"
+      "name": "Blank Finish",
+      "url": "https://spk-effa.ru/blank/finish.html"
     }
   ],
   "control_product": {
     "name": "Blank One",
     "url": "https://spk-effa.ru/blank/one.html",
-    "consecutive_runs": 1,
+    "consecutive_runs": 2,
     "source": "live_catalog"
   },
   "catalog_candidates_found": 28,
