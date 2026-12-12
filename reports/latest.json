@@ -1,8 +1,8 @@
 {
-  "timestamp_utc": "2026-12-11T00:12:27.164669+00:00",
-  "date_ufa": "2026-12-11",
+  "timestamp_utc": "2026-12-12T00:32:25.494958+00:00",
+  "date_ufa": "2026-12-12",
   "base": "https://spk-effa.ru",
-  "time_ufa": "2026-12-11T05:12:27.164669+05:00",
+  "time_ufa": "2026-12-12T05:32:25.494958+05:00",
   "checks": {
     "dns": "ok",
     "https_certificate": "ok",
@@ -46,14 +46,14 @@
       "redirected_to": null
     },
     {
-      "url": "https://spk-effa.ru/blank/one.html",
+      "url": "https://spk-effa.ru/blank/zinc.html",
       "status": "ok",
       "http_status": 200,
       "title_present": true,
       "h1_present": true,
       "h1_matches_known_product": null,
       "redirected_to": null,
-      "product_title": "Blank One",
+      "product_title": "Blank Zinc",
       "breadcrumbs": true,
       "images": [
         {
@@ -64,7 +64,7 @@
           "lazy": false
         },
         {
-          "url": "https://spk-effa.ru/img/products/Blank%20One.jpg",
+          "url": "https://spk-effa.ru/img/products/Blank%20ZINC.jpg",
           "alt_present": true,
           "complete": true,
           "loaded": true,
@@ -90,14 +90,14 @@
       ]
     },
     {
-      "url": "https://spk-effa.ru/blank/finish.html",
+      "url": "https://spk-effa.ru/blank/dtm.html",
       "status": "ok",
       "http_status": 200,
       "title_present": true,
       "h1_present": true,
-      "h1_matches_known_product": true,
+      "h1_matches_known_product": null,
       "redirected_to": null,
-      "product_title": "Blank Finish",
+      "product_title": "Blank DTM",
       "breadcrumbs": true,
       "images": [
         {
@@ -108,7 +108,7 @@
           "lazy": false
         },
         {
-          "url": "https://spk-effa.ru/img/products/Blank%20FINISH.jpg",
+          "url": "https://spk-effa.ru/img/products/Blank%20DTM.jpg",
           "alt_present": true,
           "complete": true,
           "loaded": true,
@@ -136,10 +136,10 @@
   ],
   "links": [
     {
-      "url": "https://spk-effa.ru/blank/dtm.html",
+      "url": "https://spk-effa.ru/blank/finish.html",
       "status": "ok",
       "http_status": 200,
-      "final_url": "https://spk-effa.ru/blank/dtm.html",
+      "final_url": "https://spk-effa.ru/blank/finish.html",
       "content_type": "text/html",
       "truncated": true
     },
@@ -176,6 +176,14 @@
       "truncated": true
     },
     {
+      "url": "https://spk-effa.ru/blank/one.html",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://spk-effa.ru/blank/one.html",
+      "content_type": "text/html",
+      "truncated": true
+    },
+    {
       "url": "https://spk-effa.ru/blank/sistemy-pokrytiy.html",
       "status": "ok",
       "http_status": 200,
@@ -204,14 +212,6 @@
       "status": "ok",
       "http_status": 200,
       "final_url": "https://spk-effa.ru/blank/universal.html",
-      "content_type": "text/html",
-      "truncated": true
-    },
-    {
-      "url": "https://spk-effa.ru/blank/zinc.html",
-      "status": "ok",
-      "http_status": 200,
-      "final_url": "https://spk-effa.ru/blank/zinc.html",
       "content_type": "text/html",
       "truncated": true
     },
@@ -414,97 +414,97 @@
   ],
   "pdfs": [
     {
-      "url": "https://spk-effa.ru/docs/blank/Blank_Finish.pdf",
+      "url": "https://spk-effa.ru/docs/blank/Blank_DTM.pdf",
       "status": "ok",
       "http_status": 200,
-      "final_url": "https://spk-effa.ru/docs/blank/Blank_Finish.pdf",
+      "final_url": "https://spk-effa.ru/docs/blank/Blank_DTM.pdf",
       "content_type": "application/pdf",
-      "bytes": 845799,
-      "pages": 4
+      "bytes": 1035267,
+      "pages": 5
     },
     {
-      "url": "https://spk-effa.ru/docs/blank/Blank_One.pdf",
+      "url": "https://spk-effa.ru/docs/blank/Blank_Zinc.pdf",
       "status": "ok",
       "http_status": 200,
-      "final_url": "https://spk-effa.ru/docs/blank/Blank_One.pdf",
+      "final_url": "https://spk-effa.ru/docs/blank/Blank_Zinc.pdf",
       "content_type": "application/pdf",
-      "bytes": 228684,
+      "bytes": 909564,
       "pages": 4
     }
   ],
   "search": [
     {
       "engine": "Bing",
-      "query": "\"Blank One\"",
+      "query": "\"Blank Zinc\"",
       "settings": {
         "setlang": "ru-RU"
       },
       "status": "unverified",
-      "target_path": "/blank/one.html",
+      "target_path": "/blank/zinc.html",
       "exact_product_position": null,
       "domain_positions": [],
       "reason": "Недостаточно распознанных органических результатов (другая разметка или блокировка)"
     },
     {
       "engine": "Bing",
-      "query": "\"Blank One\" spk-effa.ru",
+      "query": "\"Blank Zinc\" spk-effa.ru",
       "settings": {
         "setlang": "ru-RU"
       },
       "status": "unverified",
-      "target_path": "/blank/one.html",
+      "target_path": "/blank/zinc.html",
       "exact_product_position": null,
       "domain_positions": [],
       "reason": "Недостаточно распознанных органических результатов (другая разметка или блокировка)"
     },
     {
       "engine": "Google",
-      "query": "\"Blank One\"",
+      "query": "\"Blank Zinc\"",
       "settings": {
         "hl": "ru",
         "gl": "ru",
         "num": "10"
       },
       "status": "unverified",
-      "target_path": "/blank/one.html",
+      "target_path": "/blank/zinc.html",
       "exact_product_position": null,
       "domain_positions": [],
       "reason": "Недостаточно распознанных органических результатов (другая разметка или блокировка)"
     },
     {
       "engine": "Google",
-      "query": "\"Blank One\" spk-effa.ru",
+      "query": "\"Blank Zinc\" spk-effa.ru",
       "settings": {
         "hl": "ru",
         "gl": "ru",
         "num": "10"
       },
       "status": "unverified",
-      "target_path": "/blank/one.html",
+      "target_path": "/blank/zinc.html",
       "exact_product_position": null,
       "domain_positions": [],
       "reason": "Недостаточно распознанных органических результатов (другая разметка или блокировка)"
     },
     {
       "engine": "Яндекс",
-      "query": "\"Blank One\"",
+      "query": "\"Blank Zinc\"",
       "settings": {
         "lr": "172"
       },
       "status": "unverified",
-      "target_path": "/blank/one.html",
+      "target_path": "/blank/zinc.html",
       "exact_product_position": null,
       "domain_positions": [],
       "reason": "HTTP 302"
     },
     {
       "engine": "Яндекс",
-      "query": "\"Blank One\" spk-effa.ru",
+      "query": "\"Blank Zinc\" spk-effa.ru",
       "settings": {
         "lr": "172"
       },
       "status": "unverified",
-      "target_path": "/blank/one.html",
+      "target_path": "/blank/zinc.html",
       "exact_product_position": null,
       "domain_positions": [],
       "reason": "HTTP 302"
@@ -512,18 +512,18 @@
   ],
   "selected_products": [
     {
-      "name": "Blank One",
-      "url": "https://spk-effa.ru/blank/one.html"
+      "name": "Blank Zinc",
+      "url": "https://spk-effa.ru/blank/zinc.html"
     },
     {
-      "name": "Blank Finish",
-      "url": "https://spk-effa.ru/blank/finish.html"
+      "name": "Blank DTM",
+      "url": "https://spk-effa.ru/blank/dtm.html"
     }
   ],
   "control_product": {
-    "name": "Blank One",
-    "url": "https://spk-effa.ru/blank/one.html",
-    "consecutive_runs": 2,
+    "name": "Blank Zinc",
+    "url": "https://spk-effa.ru/blank/zinc.html",
+    "consecutive_runs": 1,
     "source": "live_catalog"
   },
   "catalog_candidates_found": 28,
@@ -644,42 +644,42 @@
     "serp": [
       {
         "engine": "Bing",
-        "query": "\"Blank One\"",
+        "query": "\"Blank Zinc\"",
         "old_position": null,
         "new_position": null,
         "change": null
       },
       {
         "engine": "Bing",
-        "query": "\"Blank One\" spk-effa.ru",
+        "query": "\"Blank Zinc\" spk-effa.ru",
         "old_position": null,
         "new_position": null,
         "change": null
       },
       {
         "engine": "Google",
-        "query": "\"Blank One\"",
+        "query": "\"Blank Zinc\"",
         "old_position": null,
         "new_position": null,
         "change": null
       },
       {
         "engine": "Google",
-        "query": "\"Blank One\" spk-effa.ru",
+        "query": "\"Blank Zinc\" spk-effa.ru",
         "old_position": null,
         "new_position": null,
         "change": null
       },
       {
         "engine": "Яндекс",
-        "query": "\"Blank One\"",
+        "query": "\"Blank Zinc\"",
         "old_position": null,
         "new_position": null,
         "change": null
       },
       {
         "engine": "Яндекс",
-        "query": "\"Blank One\" spk-effa.ru",
+        "query": "\"Blank Zinc\" spk-effa.ru",
         "old_position": null,
         "new_position": null,
         "change": null
