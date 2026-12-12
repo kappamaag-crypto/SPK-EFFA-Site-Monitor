@@ -1,6 +1,6 @@
-# QA-аудит spk-effa.ru — 2026-12-12
+# QA-аудит spk-effa.ru — 2026-12-13
 
-Время Уфа: 2026-12-12T05:32:25.494958+05:00 (UTC+5)
+Время Уфа: 2026-12-13T04:07:41.851974+05:00 (UTC+5)
 Страницы: успешно 6/6; подтверждённые HTTP/PDF-ошибки: 0; непроверено: 8.
 
 ## Проверенные страницы
@@ -9,18 +9,18 @@
 - https://spk-effa.ru/ognezaschita/ — ok (HTTP 200)
 - https://spk-effa.ru/veksa/ — ok (HTTP 200)
 - https://spk-effa.ru/blank/zinc.html — ok (HTTP 200)
-- https://spk-effa.ru/blank/dtm.html — ok (HTTP 200)
+- https://spk-effa.ru/ognezaschita/effa-ep-150k.html — ok (HTTP 200)
 
 ## Выбранные товары (ротация)
 - Blank Zinc — https://spk-effa.ru/blank/zinc.html; H1: True; совпадение H1: None; описание: True; характеристики: True; ценовой признак: False; CTA: КП/расчёт
-- Blank DTM — https://spk-effa.ru/blank/dtm.html; H1: True; совпадение H1: None; описание: True; характеристики: True; ценовой признак: False; CTA: КП/расчёт
+- ЭФФА ЭП-150К — https://spk-effa.ru/ognezaschita/effa-ep-150k.html; H1: True; совпадение H1: None; описание: True; характеристики: True; ценовой признак: False; CTA: КП/расчёт
 
 ## PDF
-- https://spk-effa.ru/docs/blank/Blank_DTM.pdf — ok; HTTP 200; страницы: 5; тип: application/pdf
 - https://spk-effa.ru/docs/blank/Blank_Zinc.pdf — ok; HTTP 200; страницы: 4; тип: application/pdf
+- https://spk-effa.ru/docs/effa/EFFA_EP150_and_EP150K.pdf — ok; HTTP 200; страницы: 3; тип: application/pdf
 
 ## Поисковая видимость: Bing, Google, Яндекс
-Случайный контрольный товар: **Blank Zinc** — https://spk-effa.ru/blank/zinc.html (проверка 1/2); кандидатов каталога: 28.
+Случайный контрольный товар: **Blank Zinc** — https://spk-effa.ru/blank/zinc.html (проверка 2/2); кандидатов каталога: 28.
 - **Bing** `"Blank Zinc"` — unverified; позиция карточки: не установлена; другие страницы домена: []; ограничение: Недостаточно распознанных органических результатов (другая разметка или блокировка)
 - **Bing** `"Blank Zinc" spk-effa.ru` — unverified; позиция карточки: не установлена; другие страницы домена: []; ограничение: Недостаточно распознанных органических результатов (другая разметка или блокировка)
 - **Google** `"Blank Zinc"` — unverified; позиция карточки: не установлена; другие страницы домена: []; ограничение: Недостаточно распознанных органических результатов (другая разметка или блокировка)
@@ -59,7 +59,7 @@
 
 ## Предупреждения
 - https://spk-effa.ru/blank/zinc.html: Изображение без содержательного alt
-- https://spk-effa.ru/blank/dtm.html: Изображение без содержательного alt
+- https://spk-effa.ru/ognezaschita/effa-ep-150k.html: Изображение без содержательного alt
 
 ## Ограничения и непроверенные элементы
 - Достоверность позиций ограничена публичной выдачей: регион и разметка могут меняться.
