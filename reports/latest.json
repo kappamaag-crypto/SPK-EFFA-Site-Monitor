@@ -1,8 +1,8 @@
 {
-  "timestamp_utc": "2026-12-12T23:07:41.851974+00:00",
-  "date_ufa": "2026-12-13",
+  "timestamp_utc": "2026-12-13T22:51:51.027199+00:00",
+  "date_ufa": "2026-12-14",
   "base": "https://spk-effa.ru",
-  "time_ufa": "2026-12-13T04:07:41.851974+05:00",
+  "time_ufa": "2026-12-14T03:51:51.027199+05:00",
   "checks": {
     "dns": "ok",
     "https_certificate": "ok",
@@ -46,14 +46,14 @@
       "redirected_to": null
     },
     {
-      "url": "https://spk-effa.ru/blank/zinc.html",
+      "url": "https://spk-effa.ru/ognezaschita/effa-kt01.html",
       "status": "ok",
       "http_status": 200,
       "title_present": true,
       "h1_present": true,
       "h1_matches_known_product": null,
       "redirected_to": null,
-      "product_title": "Blank Zinc",
+      "product_title": "ЭФФА КТ01",
       "breadcrumbs": true,
       "images": [
         {
@@ -64,7 +64,7 @@
           "lazy": false
         },
         {
-          "url": "https://spk-effa.ru/img/products/Blank%20ZINC.jpg",
+          "url": "https://spk-effa.ru/img/products/%D0%AD%D0%A4%D0%A4%D0%90_%D0%9A%D0%A201.jpg",
           "alt_present": true,
           "complete": true,
           "loaded": true,
@@ -90,14 +90,14 @@
       ]
     },
     {
-      "url": "https://spk-effa.ru/ognezaschita/effa-ep-150k.html",
+      "url": "https://spk-effa.ru/ognezaschita/effa-a-01-konstruktiv.html",
       "status": "ok",
       "http_status": 200,
       "title_present": true,
       "h1_present": true,
       "h1_matches_known_product": null,
       "redirected_to": null,
-      "product_title": "ЭФФА ЭП-150К",
+      "product_title": "ЭФФА А-01 Конструктив",
       "breadcrumbs": true,
       "images": [
         {
@@ -108,7 +108,7 @@
           "lazy": false
         },
         {
-          "url": "https://spk-effa.ru/img/products/%D0%AD%D0%A4%D0%A4%D0%90_%D0%AD%D0%9F-150%D0%9A.jpg",
+          "url": "https://spk-effa.ru/img/products/%D0%AD%D0%A4%D0%A4%D0%90_%D0%90-01_%D0%9A%D0%BE%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%82%D0%B8%D0%B2.jpg",
           "alt_present": true,
           "complete": true,
           "loaded": true,
@@ -156,14 +156,6 @@
       "status": "ok",
       "http_status": 200,
       "final_url": "https://spk-effa.ru/blank/hp.html",
-      "content_type": "text/html",
-      "truncated": true
-    },
-    {
-      "url": "https://spk-effa.ru/blank/index.html",
-      "status": "ok",
-      "http_status": 200,
-      "final_url": "https://spk-effa.ru/blank/index.html",
       "content_type": "text/html",
       "truncated": true
     },
@@ -224,6 +216,14 @@
       "truncated": true
     },
     {
+      "url": "https://spk-effa.ru/blank/zinc.html",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://spk-effa.ru/blank/zinc.html",
+      "content_type": "text/html",
+      "truncated": true
+    },
+    {
       "url": "https://spk-effa.ru/kalkulyatory.html",
       "status": "ok",
       "http_status": 200,
@@ -256,14 +256,6 @@
       "truncated": true
     },
     {
-      "url": "https://spk-effa.ru/ognezaschita/effa-a-01-konstruktiv.html",
-      "status": "ok",
-      "http_status": 200,
-      "final_url": "https://spk-effa.ru/ognezaschita/effa-a-01-konstruktiv.html",
-      "content_type": "text/html",
-      "truncated": true
-    },
-    {
       "url": "https://spk-effa.ru/ognezaschita/effa-a-01.html",
       "status": "ok",
       "http_status": 200,
@@ -280,18 +272,18 @@
       "truncated": true
     },
     {
-      "url": "https://spk-effa.ru/ognezaschita/effa-kabel.html",
+      "url": "https://spk-effa.ru/ognezaschita/effa-ep-150k.html",
       "status": "ok",
       "http_status": 200,
-      "final_url": "https://spk-effa.ru/ognezaschita/effa-kabel.html",
+      "final_url": "https://spk-effa.ru/ognezaschita/effa-ep-150k.html",
       "content_type": "text/html",
       "truncated": true
     },
     {
-      "url": "https://spk-effa.ru/ognezaschita/effa-kt01.html",
+      "url": "https://spk-effa.ru/ognezaschita/effa-kabel.html",
       "status": "ok",
       "http_status": 200,
-      "final_url": "https://spk-effa.ru/ognezaschita/effa-kt01.html",
+      "final_url": "https://spk-effa.ru/ognezaschita/effa-kabel.html",
       "content_type": "text/html",
       "truncated": true
     },
@@ -430,97 +422,97 @@
   ],
   "pdfs": [
     {
-      "url": "https://spk-effa.ru/docs/blank/Blank_Zinc.pdf",
+      "url": "https://spk-effa.ru/docs/effa/EFFA_01_organic_and_EFFA_KT01_organic.pdf",
       "status": "ok",
       "http_status": 200,
-      "final_url": "https://spk-effa.ru/docs/blank/Blank_Zinc.pdf",
+      "final_url": "https://spk-effa.ru/docs/effa/EFFA_01_organic_and_EFFA_KT01_organic.pdf",
       "content_type": "application/pdf",
-      "bytes": 909564,
-      "pages": 4
+      "bytes": 5000576,
+      "pages": 3
     },
     {
-      "url": "https://spk-effa.ru/docs/effa/EFFA_EP150_and_EP150K.pdf",
+      "url": "https://spk-effa.ru/docs/effa/EFFA_A-01konstructive.pdf",
       "status": "ok",
       "http_status": 200,
-      "final_url": "https://spk-effa.ru/docs/effa/EFFA_EP150_and_EP150K.pdf",
+      "final_url": "https://spk-effa.ru/docs/effa/EFFA_A-01konstructive.pdf",
       "content_type": "application/pdf",
-      "bytes": 1991209,
-      "pages": 3
+      "bytes": 446936,
+      "pages": 2
     }
   ],
   "search": [
     {
       "engine": "Bing",
-      "query": "\"Blank Zinc\"",
+      "query": "\"ЭФФА КТ01\"",
       "settings": {
         "setlang": "ru-RU"
       },
       "status": "unverified",
-      "target_path": "/blank/zinc.html",
+      "target_path": "/ognezaschita/effa-kt01.html",
       "exact_product_position": null,
       "domain_positions": [],
       "reason": "Недостаточно распознанных органических результатов (другая разметка или блокировка)"
     },
     {
       "engine": "Bing",
-      "query": "\"Blank Zinc\" spk-effa.ru",
+      "query": "\"ЭФФА КТ01\" spk-effa.ru",
       "settings": {
         "setlang": "ru-RU"
       },
       "status": "unverified",
-      "target_path": "/blank/zinc.html",
+      "target_path": "/ognezaschita/effa-kt01.html",
       "exact_product_position": null,
       "domain_positions": [],
       "reason": "Недостаточно распознанных органических результатов (другая разметка или блокировка)"
     },
     {
       "engine": "Google",
-      "query": "\"Blank Zinc\"",
+      "query": "\"ЭФФА КТ01\"",
       "settings": {
         "hl": "ru",
         "gl": "ru",
         "num": "10"
       },
       "status": "unverified",
-      "target_path": "/blank/zinc.html",
+      "target_path": "/ognezaschita/effa-kt01.html",
       "exact_product_position": null,
       "domain_positions": [],
       "reason": "Недостаточно распознанных органических результатов (другая разметка или блокировка)"
     },
     {
       "engine": "Google",
-      "query": "\"Blank Zinc\" spk-effa.ru",
+      "query": "\"ЭФФА КТ01\" spk-effa.ru",
       "settings": {
         "hl": "ru",
         "gl": "ru",
         "num": "10"
       },
       "status": "unverified",
-      "target_path": "/blank/zinc.html",
+      "target_path": "/ognezaschita/effa-kt01.html",
       "exact_product_position": null,
       "domain_positions": [],
       "reason": "Недостаточно распознанных органических результатов (другая разметка или блокировка)"
     },
     {
       "engine": "Яндекс",
-      "query": "\"Blank Zinc\"",
+      "query": "\"ЭФФА КТ01\"",
       "settings": {
         "lr": "172"
       },
       "status": "unverified",
-      "target_path": "/blank/zinc.html",
+      "target_path": "/ognezaschita/effa-kt01.html",
       "exact_product_position": null,
       "domain_positions": [],
       "reason": "HTTP 302"
     },
     {
       "engine": "Яндекс",
-      "query": "\"Blank Zinc\" spk-effa.ru",
+      "query": "\"ЭФФА КТ01\" spk-effa.ru",
       "settings": {
         "lr": "172"
       },
       "status": "unverified",
-      "target_path": "/blank/zinc.html",
+      "target_path": "/ognezaschita/effa-kt01.html",
       "exact_product_position": null,
       "domain_positions": [],
       "reason": "HTTP 302"
@@ -528,18 +520,18 @@
   ],
   "selected_products": [
     {
-      "name": "Blank Zinc",
-      "url": "https://spk-effa.ru/blank/zinc.html"
+      "name": "ЭФФА КТ01",
+      "url": "https://spk-effa.ru/ognezaschita/effa-kt01.html"
     },
     {
-      "name": "ЭФФА ЭП-150К",
-      "url": "https://spk-effa.ru/ognezaschita/effa-ep-150k.html"
+      "name": "ЭФФА А-01 Конструктив",
+      "url": "https://spk-effa.ru/ognezaschita/effa-a-01-konstruktiv.html"
     }
   ],
   "control_product": {
-    "name": "Blank Zinc",
-    "url": "https://spk-effa.ru/blank/zinc.html",
-    "consecutive_runs": 2,
+    "name": "ЭФФА КТ01",
+    "url": "https://spk-effa.ru/ognezaschita/effa-kt01.html",
+    "consecutive_runs": 1,
     "source": "live_catalog"
   },
   "catalog_candidates_found": 28,
@@ -660,42 +652,42 @@
     "serp": [
       {
         "engine": "Bing",
-        "query": "\"Blank Zinc\"",
+        "query": "\"ЭФФА КТ01\"",
         "old_position": null,
         "new_position": null,
         "change": null
       },
       {
         "engine": "Bing",
-        "query": "\"Blank Zinc\" spk-effa.ru",
+        "query": "\"ЭФФА КТ01\" spk-effa.ru",
         "old_position": null,
         "new_position": null,
         "change": null
       },
       {
         "engine": "Google",
-        "query": "\"Blank Zinc\"",
+        "query": "\"ЭФФА КТ01\"",
         "old_position": null,
         "new_position": null,
         "change": null
       },
       {
         "engine": "Google",
-        "query": "\"Blank Zinc\" spk-effa.ru",
+        "query": "\"ЭФФА КТ01\" spk-effa.ru",
         "old_position": null,
         "new_position": null,
         "change": null
       },
       {
         "engine": "Яндекс",
-        "query": "\"Blank Zinc\"",
+        "query": "\"ЭФФА КТ01\"",
         "old_position": null,
         "new_position": null,
         "change": null
       },
       {
         "engine": "Яндекс",
-        "query": "\"Blank Zinc\" spk-effa.ru",
+        "query": "\"ЭФФА КТ01\" spk-effa.ru",
         "old_position": null,
         "new_position": null,
         "change": null
