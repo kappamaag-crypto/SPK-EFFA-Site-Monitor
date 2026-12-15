@@ -1,8 +1,8 @@
 {
-  "timestamp_utc": "2026-12-13T22:51:51.027199+00:00",
-  "date_ufa": "2026-12-14",
+  "timestamp_utc": "2026-12-15T03:39:06.026374+00:00",
+  "date_ufa": "2026-12-15",
   "base": "https://spk-effa.ru",
-  "time_ufa": "2026-12-14T03:51:51.027199+05:00",
+  "time_ufa": "2026-12-15T08:39:06.026374+05:00",
   "checks": {
     "dns": "ok",
     "https_certificate": "ok",
@@ -90,14 +90,14 @@
       ]
     },
     {
-      "url": "https://spk-effa.ru/ognezaschita/effa-a-01-konstruktiv.html",
+      "url": "https://spk-effa.ru/ognezaschita/effa-a-01.html",
       "status": "ok",
       "http_status": 200,
       "title_present": true,
       "h1_present": true,
-      "h1_matches_known_product": null,
+      "h1_matches_known_product": true,
       "redirected_to": null,
-      "product_title": "ЭФФА А-01 Конструктив",
+      "product_title": "ЭФФА А-01",
       "breadcrumbs": true,
       "images": [
         {
@@ -108,7 +108,7 @@
           "lazy": false
         },
         {
-          "url": "https://spk-effa.ru/img/products/%D0%AD%D0%A4%D0%A4%D0%90_%D0%90-01_%D0%9A%D0%BE%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%82%D0%B8%D0%B2.jpg",
+          "url": "https://spk-effa.ru/img/products/%D0%AD%D0%A4%D0%A4%D0%90_%D0%90-01.jpg",
           "alt_present": true,
           "complete": true,
           "loaded": true,
@@ -256,10 +256,10 @@
       "truncated": true
     },
     {
-      "url": "https://spk-effa.ru/ognezaschita/effa-a-01.html",
+      "url": "https://spk-effa.ru/ognezaschita/effa-a-01-konstruktiv.html",
       "status": "ok",
       "http_status": 200,
-      "final_url": "https://spk-effa.ru/ognezaschita/effa-a-01.html",
+      "final_url": "https://spk-effa.ru/ognezaschita/effa-a-01-konstruktiv.html",
       "content_type": "text/html",
       "truncated": true
     },
@@ -431,13 +431,13 @@
       "pages": 3
     },
     {
-      "url": "https://spk-effa.ru/docs/effa/EFFA_A-01konstructive.pdf",
+      "url": "https://spk-effa.ru/docs/effa/EFFA_A-01.pdf",
       "status": "ok",
       "http_status": 200,
-      "final_url": "https://spk-effa.ru/docs/effa/EFFA_A-01konstructive.pdf",
+      "final_url": "https://spk-effa.ru/docs/effa/EFFA_A-01.pdf",
       "content_type": "application/pdf",
-      "bytes": 446936,
-      "pages": 2
+      "bytes": 59186,
+      "pages": 1
     }
   ],
   "search": [
@@ -524,14 +524,14 @@
       "url": "https://spk-effa.ru/ognezaschita/effa-kt01.html"
     },
     {
-      "name": "ЭФФА А-01 Конструктив",
-      "url": "https://spk-effa.ru/ognezaschita/effa-a-01-konstruktiv.html"
+      "name": "ЭФФА А-01",
+      "url": "https://spk-effa.ru/ognezaschita/effa-a-01.html"
     }
   ],
   "control_product": {
     "name": "ЭФФА КТ01",
     "url": "https://spk-effa.ru/ognezaschita/effa-kt01.html",
-    "consecutive_runs": 1,
+    "consecutive_runs": 2,
     "source": "live_catalog"
   },
   "catalog_candidates_found": 28,

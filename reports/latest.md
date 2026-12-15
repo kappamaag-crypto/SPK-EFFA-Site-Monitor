@@ -1,6 +1,6 @@
-# QA-аудит spk-effa.ru — 2026-12-14
+# QA-аудит spk-effa.ru — 2026-12-15
 
-Время Уфа: 2026-12-14T03:51:51.027199+05:00 (UTC+5)
+Время Уфа: 2026-12-15T08:39:06.026374+05:00 (UTC+5)
 Страницы: успешно 6/6; подтверждённые HTTP/PDF-ошибки: 0; непроверено: 8.
 
 ## Проверенные страницы
@@ -9,18 +9,18 @@
 - https://spk-effa.ru/ognezaschita/ — ok (HTTP 200)
 - https://spk-effa.ru/veksa/ — ok (HTTP 200)
 - https://spk-effa.ru/ognezaschita/effa-kt01.html — ok (HTTP 200)
-- https://spk-effa.ru/ognezaschita/effa-a-01-konstruktiv.html — ok (HTTP 200)
+- https://spk-effa.ru/ognezaschita/effa-a-01.html — ok (HTTP 200)
 
 ## Выбранные товары (ротация)
 - ЭФФА КТ01 — https://spk-effa.ru/ognezaschita/effa-kt01.html; H1: True; совпадение H1: None; описание: True; характеристики: True; ценовой признак: False; CTA: КП/расчёт
-- ЭФФА А-01 Конструктив — https://spk-effa.ru/ognezaschita/effa-a-01-konstruktiv.html; H1: True; совпадение H1: None; описание: True; характеристики: True; ценовой признак: False; CTA: КП/расчёт
+- ЭФФА А-01 — https://spk-effa.ru/ognezaschita/effa-a-01.html; H1: True; совпадение H1: True; описание: True; характеристики: True; ценовой признак: False; CTA: КП/расчёт
 
 ## PDF
 - https://spk-effa.ru/docs/effa/EFFA_01_organic_and_EFFA_KT01_organic.pdf — ok; HTTP 200; страницы: 3; тип: application/pdf
-- https://spk-effa.ru/docs/effa/EFFA_A-01konstructive.pdf — ok; HTTP 200; страницы: 2; тип: application/pdf
+- https://spk-effa.ru/docs/effa/EFFA_A-01.pdf — ok; HTTP 200; страницы: 1; тип: application/pdf
 
 ## Поисковая видимость: Bing, Google, Яндекс
-Случайный контрольный товар: **ЭФФА КТ01** — https://spk-effa.ru/ognezaschita/effa-kt01.html (проверка 1/2); кандидатов каталога: 28.
+Случайный контрольный товар: **ЭФФА КТ01** — https://spk-effa.ru/ognezaschita/effa-kt01.html (проверка 2/2); кандидатов каталога: 28.
 - **Bing** `"ЭФФА КТ01"` — unverified; позиция карточки: не установлена; другие страницы домена: []; ограничение: Недостаточно распознанных органических результатов (другая разметка или блокировка)
 - **Bing** `"ЭФФА КТ01" spk-effa.ru` — unverified; позиция карточки: не установлена; другие страницы домена: []; ограничение: Недостаточно распознанных органических результатов (другая разметка или блокировка)
 - **Google** `"ЭФФА КТ01"` — unverified; позиция карточки: не установлена; другие страницы домена: []; ограничение: Недостаточно распознанных органических результатов (другая разметка или блокировка)
@@ -59,7 +59,7 @@
 
 ## Предупреждения
 - https://spk-effa.ru/ognezaschita/effa-kt01.html: Изображение без содержательного alt
-- https://spk-effa.ru/ognezaschita/effa-a-01-konstruktiv.html: Изображение без содержательного alt
+- https://spk-effa.ru/ognezaschita/effa-a-01.html: Изображение без содержательного alt
 
 ## Ограничения и непроверенные элементы
 - Достоверность позиций ограничена публичной выдачей: регион и разметка могут меняться.
