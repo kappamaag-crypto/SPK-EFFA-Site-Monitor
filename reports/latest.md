@@ -1,6 +1,6 @@
-# QA-аудит spk-effa.ru — 2026-12-18
+# QA-аудит spk-effa.ru — 2026-12-19
 
-Время Уфа: 2026-12-18T18:53:39.133008+05:00 (UTC+5)
+Время Уфа: 2026-12-19T18:15:19.839409+05:00 (UTC+5)
 Страницы: успешно 6/6; подтверждённые HTTP/PDF-ошибки: 0; непроверено: 8.
 
 ## Проверенные страницы
@@ -9,18 +9,17 @@
 - https://spk-effa.ru/ognezaschita/ — ok (HTTP 200)
 - https://spk-effa.ru/veksa/ — ok (HTTP 200)
 - https://spk-effa.ru/veksa/pp-11.html — ok (HTTP 200)
-- https://spk-effa.ru/ognezaschita/effa-pu-026.html — ok (HTTP 200)
+- https://spk-effa.ru/veksa/primenenie.html — ok (HTTP 200)
 
 ## Выбранные товары (ротация)
 - VEKSA PP 11 — https://spk-effa.ru/veksa/pp-11.html; H1: True; совпадение H1: True; описание: True; характеристики: True; ценовой признак: False; CTA: КП/расчёт
-- ЭФФА ПУ-026 — https://spk-effa.ru/ognezaschita/effa-pu-026.html; H1: True; совпадение H1: None; описание: True; характеристики: True; ценовой признак: False; CTA: КП/расчёт
+- Области применения — https://spk-effa.ru/veksa/primenenie.html; H1: True; совпадение H1: None; описание: True; характеристики: False; ценовой признак: False; CTA: не обнаружены
 
 ## PDF
-- https://spk-effa.ru/docs/effa/%D0%A2%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D1%82_%D0%AD%D0%A4%D0%A4%D0%90_%D0%9F%D0%A3_026.pdf — ok; HTTP 200; страницы: 2; тип: application/pdf
 - https://spk-effa.ru/docs/veksa/VEKSA_PP_11.pdf — ok; HTTP 200; страницы: 3; тип: application/pdf
 
 ## Поисковая видимость: Bing, Google, Яндекс
-Случайный контрольный товар: **VEKSA PP 11** — https://spk-effa.ru/veksa/pp-11.html (проверка 1/2); кандидатов каталога: 28.
+Случайный контрольный товар: **VEKSA PP 11** — https://spk-effa.ru/veksa/pp-11.html (проверка 2/2); кандидатов каталога: 28.
 - **Bing** `"VEKSA PP 11"` — unverified; позиция карточки: не установлена; другие страницы домена: []; ограничение: Недостаточно распознанных органических результатов (другая разметка или блокировка)
 - **Bing** `"VEKSA PP 11" spk-effa.ru` — unverified; позиция карточки: не установлена; другие страницы домена: []; ограничение: Недостаточно распознанных органических результатов (другая разметка или блокировка)
 - **Google** `"VEKSA PP 11"` — unverified; позиция карточки: не установлена; другие страницы домена: []; ограничение: Недостаточно распознанных органических результатов (другая разметка или блокировка)
@@ -59,7 +58,7 @@
 
 ## Предупреждения
 - https://spk-effa.ru/veksa/pp-11.html: Изображение без содержательного alt
-- https://spk-effa.ru/ognezaschita/effa-pu-026.html: Изображение без содержательного alt
+- https://spk-effa.ru/veksa/primenenie.html: Изображение без содержательного alt
 
 ## Ограничения и непроверенные элементы
 - Достоверность позиций ограничена публичной выдачей: регион и разметка могут меняться.
