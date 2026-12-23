@@ -1,8 +1,8 @@
 {
-  "timestamp_utc": "2026-12-21T19:50:10.097309+00:00",
-  "date_ufa": "2026-12-22",
+  "timestamp_utc": "2026-12-23T14:54:47.634734+00:00",
+  "date_ufa": "2026-12-23",
   "base": "https://spk-effa.ru",
-  "time_ufa": "2026-12-22T00:50:10.097309+05:00",
+  "time_ufa": "2026-12-23T19:54:47.634734+05:00",
   "checks": {
     "dns": "ok",
     "https_certificate": "ok",
@@ -90,14 +90,14 @@
       ]
     },
     {
-      "url": "https://spk-effa.ru/veksa/pr-10.html",
+      "url": "https://spk-effa.ru/veksa/rezhim-ukladki.html",
       "status": "ok",
       "http_status": 200,
       "title_present": true,
       "h1_present": true,
-      "h1_matches_known_product": true,
+      "h1_matches_known_product": null,
       "redirected_to": null,
-      "product_title": "VEKSA PR 10",
+      "product_title": "Технология укладки",
       "breadcrumbs": true,
       "images": [
         {
@@ -108,13 +108,6 @@
           "lazy": false
         },
         {
-          "url": "https://spk-effa.ru/img/products/Veksa-floor.jpg",
-          "alt_present": true,
-          "complete": true,
-          "loaded": true,
-          "lazy": true
-        },
-        {
           "url": "https://spk-effa.ru/img/logo-spk-effa-mark.svg",
           "alt_present": false,
           "complete": true,
@@ -123,11 +116,9 @@
         }
       ],
       "description_present": true,
-      "specification_present": true,
+      "specification_present": false,
       "price_signal_present": false,
-      "cta_types": [
-        "КП/расчёт"
-      ],
+      "cta_types": [],
       "warnings": [
         "Изображение без содержательного alt",
         "Изображение без содержательного alt"
@@ -220,6 +211,14 @@
       "status": "ok",
       "http_status": 200,
       "final_url": "https://spk-effa.ru/blank/zinc.html",
+      "content_type": "text/html",
+      "truncated": true
+    },
+    {
+      "url": "https://spk-effa.ru/index.html",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://spk-effa.ru/index.html",
       "content_type": "text/html",
       "truncated": true
     },
@@ -376,18 +375,18 @@
       "truncated": true
     },
     {
-      "url": "https://spk-effa.ru/veksa/primenenie.html",
+      "url": "https://spk-effa.ru/veksa/pr-10.html",
       "status": "ok",
       "http_status": 200,
-      "final_url": "https://spk-effa.ru/veksa/primenenie.html",
+      "final_url": "https://spk-effa.ru/veksa/pr-10.html",
       "content_type": "text/html",
       "truncated": true
     },
     {
-      "url": "https://spk-effa.ru/veksa/rezhim-ukladki.html",
+      "url": "https://spk-effa.ru/veksa/primenenie.html",
       "status": "ok",
       "http_status": 200,
-      "final_url": "https://spk-effa.ru/veksa/rezhim-ukladki.html",
+      "final_url": "https://spk-effa.ru/veksa/primenenie.html",
       "content_type": "text/html",
       "truncated": true
     },
@@ -429,15 +428,6 @@
       "content_type": "application/pdf",
       "bytes": 228684,
       "pages": 4
-    },
-    {
-      "url": "https://spk-effa.ru/docs/veksa/VEKSA_PR_10.pdf",
-      "status": "ok",
-      "http_status": 200,
-      "final_url": "https://spk-effa.ru/docs/veksa/VEKSA_PR_10.pdf",
-      "content_type": "application/pdf",
-      "bytes": 204099,
-      "pages": 3
     }
   ],
   "search": [
@@ -524,14 +514,14 @@
       "url": "https://spk-effa.ru/blank/one.html"
     },
     {
-      "name": "VEKSA PR 10",
-      "url": "https://spk-effa.ru/veksa/pr-10.html"
+      "name": "Технология укладки",
+      "url": "https://spk-effa.ru/veksa/rezhim-ukladki.html"
     }
   ],
   "control_product": {
     "name": "Blank One",
     "url": "https://spk-effa.ru/blank/one.html",
-    "consecutive_runs": 1,
+    "consecutive_runs": 2,
     "source": "live_catalog"
   },
   "catalog_candidates_found": 28,

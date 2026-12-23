@@ -1,6 +1,6 @@
-# QA-аудит spk-effa.ru — 2026-12-22
+# QA-аудит spk-effa.ru — 2026-12-23
 
-Время Уфа: 2026-12-22T00:50:10.097309+05:00 (UTC+5)
+Время Уфа: 2026-12-23T19:54:47.634734+05:00 (UTC+5)
 Страницы: успешно 6/6; подтверждённые HTTP/PDF-ошибки: 0; непроверено: 8.
 
 ## Проверенные страницы
@@ -9,18 +9,17 @@
 - https://spk-effa.ru/ognezaschita/ — ok (HTTP 200)
 - https://spk-effa.ru/veksa/ — ok (HTTP 200)
 - https://spk-effa.ru/blank/one.html — ok (HTTP 200)
-- https://spk-effa.ru/veksa/pr-10.html — ok (HTTP 200)
+- https://spk-effa.ru/veksa/rezhim-ukladki.html — ok (HTTP 200)
 
 ## Выбранные товары (ротация)
 - Blank One — https://spk-effa.ru/blank/one.html; H1: True; совпадение H1: None; описание: True; характеристики: True; ценовой признак: False; CTA: КП/расчёт
-- VEKSA PR 10 — https://spk-effa.ru/veksa/pr-10.html; H1: True; совпадение H1: True; описание: True; характеристики: True; ценовой признак: False; CTA: КП/расчёт
+- Технология укладки — https://spk-effa.ru/veksa/rezhim-ukladki.html; H1: True; совпадение H1: None; описание: True; характеристики: False; ценовой признак: False; CTA: не обнаружены
 
 ## PDF
 - https://spk-effa.ru/docs/blank/Blank_One.pdf — ok; HTTP 200; страницы: 4; тип: application/pdf
-- https://spk-effa.ru/docs/veksa/VEKSA_PR_10.pdf — ok; HTTP 200; страницы: 3; тип: application/pdf
 
 ## Поисковая видимость: Bing, Google, Яндекс
-Случайный контрольный товар: **Blank One** — https://spk-effa.ru/blank/one.html (проверка 1/2); кандидатов каталога: 28.
+Случайный контрольный товар: **Blank One** — https://spk-effa.ru/blank/one.html (проверка 2/2); кандидатов каталога: 28.
 - **Bing** `"Blank One"` — unverified; позиция карточки: не установлена; другие страницы домена: []; ограничение: Недостаточно распознанных органических результатов (другая разметка или блокировка)
 - **Bing** `"Blank One" spk-effa.ru` — unverified; позиция карточки: не установлена; другие страницы домена: []; ограничение: Недостаточно распознанных органических результатов (другая разметка или блокировка)
 - **Google** `"Blank One"` — unverified; позиция карточки: не установлена; другие страницы домена: []; ограничение: Недостаточно распознанных органических результатов (другая разметка или блокировка)
@@ -59,7 +58,7 @@
 
 ## Предупреждения
 - https://spk-effa.ru/blank/one.html: Изображение без содержательного alt
-- https://spk-effa.ru/veksa/pr-10.html: Изображение без содержательного alt
+- https://spk-effa.ru/veksa/rezhim-ukladki.html: Изображение без содержательного alt
 
 ## Ограничения и непроверенные элементы
 - Достоверность позиций ограничена публичной выдачей: регион и разметка могут меняться.
