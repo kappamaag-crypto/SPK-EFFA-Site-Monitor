@@ -1,6 +1,6 @@
-# QA-аудит spk-effa.ru — 2026-12-24
+# QA-аудит spk-effa.ru — 2026-12-25
 
-Время Уфа: 2026-12-24T19:52:20.347529+05:00 (UTC+5)
+Время Уфа: 2026-12-25T19:47:49.421566+05:00 (UTC+5)
 Страницы: успешно 6/6; подтверждённые HTTP/PDF-ошибки: 0; непроверено: 8.
 
 ## Проверенные страницы
@@ -9,18 +9,18 @@
 - https://spk-effa.ru/ognezaschita/ — ok (HTTP 200)
 - https://spk-effa.ru/veksa/ — ok (HTTP 200)
 - https://spk-effa.ru/blank/universal.html — ok (HTTP 200)
-- https://spk-effa.ru/veksa/ep-20.html — ok (HTTP 200)
+- https://spk-effa.ru/blank/mio.html — ok (HTTP 200)
 
 ## Выбранные товары (ротация)
 - Blank Universal — https://spk-effa.ru/blank/universal.html; H1: True; совпадение H1: True; описание: True; характеристики: True; ценовой признак: False; CTA: КП/расчёт
-- VEKSA EP 20 — https://spk-effa.ru/veksa/ep-20.html; H1: True; совпадение H1: None; описание: True; характеристики: True; ценовой признак: False; CTA: КП/расчёт
+- Blank MIO — https://spk-effa.ru/blank/mio.html; H1: True; совпадение H1: None; описание: True; характеристики: True; ценовой признак: False; CTA: КП/расчёт
 
 ## PDF
+- https://spk-effa.ru/docs/blank/Blank_MIO.pdf — ok; HTTP 200; страницы: 4; тип: application/pdf
 - https://spk-effa.ru/docs/blank/Blank_Universal.pdf — ok; HTTP 200; страницы: 5; тип: application/pdf
-- https://spk-effa.ru/docs/veksa/VEKSA_EP_20.pdf — ok; HTTP 200; страницы: 4; тип: application/pdf
 
 ## Поисковая видимость: Bing, Google, Яндекс
-Случайный контрольный товар: **Blank Universal** — https://spk-effa.ru/blank/universal.html (проверка 1/2); кандидатов каталога: 28.
+Случайный контрольный товар: **Blank Universal** — https://spk-effa.ru/blank/universal.html (проверка 2/2); кандидатов каталога: 28.
 - **Bing** `"Blank Universal"` — unverified; позиция карточки: не установлена; другие страницы домена: []; ограничение: Недостаточно распознанных органических результатов (другая разметка или блокировка)
 - **Bing** `"Blank Universal" spk-effa.ru` — unverified; позиция карточки: не установлена; другие страницы домена: []; ограничение: Недостаточно распознанных органических результатов (другая разметка или блокировка)
 - **Google** `"Blank Universal"` — unverified; позиция карточки: не установлена; другие страницы домена: []; ограничение: Недостаточно распознанных органических результатов (другая разметка или блокировка)
@@ -59,7 +59,7 @@
 
 ## Предупреждения
 - https://spk-effa.ru/blank/universal.html: Изображение без содержательного alt
-- https://spk-effa.ru/veksa/ep-20.html: Изображение без содержательного alt
+- https://spk-effa.ru/blank/mio.html: Изображение без содержательного alt
 
 ## Ограничения и непроверенные элементы
 - Достоверность позиций ограничена публичной выдачей: регион и разметка могут меняться.
