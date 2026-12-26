@@ -1,6 +1,6 @@
-# QA-аудит spk-effa.ru — 2026-12-25
+# QA-аудит spk-effa.ru — 2026-12-26
 
-Время Уфа: 2026-12-25T19:47:49.421566+05:00 (UTC+5)
+Время Уфа: 2026-12-26T19:11:40.337181+05:00 (UTC+5)
 Страницы: успешно 6/6; подтверждённые HTTP/PDF-ошибки: 0; непроверено: 8.
 
 ## Проверенные страницы
@@ -8,33 +8,33 @@
 - https://spk-effa.ru/blank/ — ok (HTTP 200)
 - https://spk-effa.ru/ognezaschita/ — ok (HTTP 200)
 - https://spk-effa.ru/veksa/ — ok (HTTP 200)
-- https://spk-effa.ru/blank/universal.html — ok (HTTP 200)
-- https://spk-effa.ru/blank/mio.html — ok (HTTP 200)
+- https://spk-effa.ru/blank/finish.html — ok (HTTP 200)
+- https://spk-effa.ru/blank/tank-lp.html — ok (HTTP 200)
 
 ## Выбранные товары (ротация)
-- Blank Universal — https://spk-effa.ru/blank/universal.html; H1: True; совпадение H1: True; описание: True; характеристики: True; ценовой признак: False; CTA: КП/расчёт
-- Blank MIO — https://spk-effa.ru/blank/mio.html; H1: True; совпадение H1: None; описание: True; характеристики: True; ценовой признак: False; CTA: КП/расчёт
+- Blank Finish — https://spk-effa.ru/blank/finish.html; H1: True; совпадение H1: True; описание: True; характеристики: True; ценовой признак: False; CTA: КП/расчёт
+- Blank Tank LP — https://spk-effa.ru/blank/tank-lp.html; H1: True; совпадение H1: None; описание: True; характеристики: True; ценовой признак: False; CTA: КП/расчёт
 
 ## PDF
-- https://spk-effa.ru/docs/blank/Blank_MIO.pdf — ok; HTTP 200; страницы: 4; тип: application/pdf
-- https://spk-effa.ru/docs/blank/Blank_Universal.pdf — ok; HTTP 200; страницы: 5; тип: application/pdf
+- https://spk-effa.ru/docs/blank/Blank_Finish.pdf — ok; HTTP 200; страницы: 4; тип: application/pdf
+- https://spk-effa.ru/docs/blank/Blank_Tank_LP.pdf — ok; HTTP 200; страницы: 5; тип: application/pdf
 
 ## Поисковая видимость: Bing, Google, Яндекс
-Случайный контрольный товар: **Blank Universal** — https://spk-effa.ru/blank/universal.html (проверка 2/2); кандидатов каталога: 28.
-- **Bing** `"Blank Universal"` — unverified; позиция карточки: не установлена; другие страницы домена: []; ограничение: Недостаточно распознанных органических результатов (другая разметка или блокировка)
-- **Bing** `"Blank Universal" spk-effa.ru` — unverified; позиция карточки: не установлена; другие страницы домена: []; ограничение: Недостаточно распознанных органических результатов (другая разметка или блокировка)
-- **Google** `"Blank Universal"` — unverified; позиция карточки: не установлена; другие страницы домена: []; ограничение: Недостаточно распознанных органических результатов (другая разметка или блокировка)
-- **Google** `"Blank Universal" spk-effa.ru` — unverified; позиция карточки: не установлена; другие страницы домена: []; ограничение: Недостаточно распознанных органических результатов (другая разметка или блокировка)
-- **Яндекс** `"Blank Universal"` — unverified; позиция карточки: не установлена; другие страницы домена: []; ограничение: HTTP 302
-- **Яндекс** `"Blank Universal" spk-effa.ru` — unverified; позиция карточки: не установлена; другие страницы домена: []; ограничение: HTTP 302
+Случайный контрольный товар: **Blank Finish** — https://spk-effa.ru/blank/finish.html (проверка 1/2); кандидатов каталога: 28.
+- **Bing** `"Blank Finish"` — unverified; позиция карточки: не установлена; другие страницы домена: []; ограничение: Недостаточно распознанных органических результатов (другая разметка или блокировка)
+- **Bing** `"Blank Finish" spk-effa.ru` — unverified; позиция карточки: не установлена; другие страницы домена: []; ограничение: Недостаточно распознанных органических результатов (другая разметка или блокировка)
+- **Google** `"Blank Finish"` — unverified; позиция карточки: не установлена; другие страницы домена: []; ограничение: Недостаточно распознанных органических результатов (другая разметка или блокировка)
+- **Google** `"Blank Finish" spk-effa.ru` — unverified; позиция карточки: не установлена; другие страницы домена: []; ограничение: Недостаточно распознанных органических результатов (другая разметка или блокировка)
+- **Яндекс** `"Blank Finish"` — unverified; позиция карточки: не установлена; другие страницы домена: []; ограничение: HTTP 302
+- **Яндекс** `"Blank Finish" spk-effa.ru` — unverified; позиция карточки: не установлена; другие страницы домена: []; ограничение: HTTP 302
 
 ## Сравнение с предыдущим прогоном
-- **Bing** `"Blank Universal"`: раньше None, сейчас None; изменение: несопоставимо
-- **Bing** `"Blank Universal" spk-effa.ru`: раньше None, сейчас None; изменение: несопоставимо
-- **Google** `"Blank Universal"`: раньше None, сейчас None; изменение: несопоставимо
-- **Google** `"Blank Universal" spk-effa.ru`: раньше None, сейчас None; изменение: несопоставимо
-- **Яндекс** `"Blank Universal"`: раньше None, сейчас None; изменение: несопоставимо
-- **Яндекс** `"Blank Universal" spk-effa.ru`: раньше None, сейчас None; изменение: несопоставимо
+- **Bing** `"Blank Finish"`: раньше None, сейчас None; изменение: несопоставимо
+- **Bing** `"Blank Finish" spk-effa.ru`: раньше None, сейчас None; изменение: несопоставимо
+- **Google** `"Blank Finish"`: раньше None, сейчас None; изменение: несопоставимо
+- **Google** `"Blank Finish" spk-effa.ru`: раньше None, сейчас None; изменение: несопоставимо
+- **Яндекс** `"Blank Finish"`: раньше None, сейчас None; изменение: несопоставимо
+- **Яндекс** `"Blank Finish" spk-effa.ru`: раньше None, сейчас None; изменение: несопоставимо
 - Новые подтверждённые ошибки ссылок/PDF: нет
 - Подтверждённые исправления ссылок/PDF: нет
 
@@ -58,8 +58,8 @@
 - Новых подтверждённых HTTP/PDF-ошибок в проверенной выборке нет.
 
 ## Предупреждения
-- https://spk-effa.ru/blank/universal.html: Изображение без содержательного alt
-- https://spk-effa.ru/blank/mio.html: Изображение без содержательного alt
+- https://spk-effa.ru/blank/finish.html: Изображение без содержательного alt
+- https://spk-effa.ru/blank/tank-lp.html: Изображение без содержательного alt
 
 ## Ограничения и непроверенные элементы
 - Достоверность позиций ограничена публичной выдачей: регион и разметка могут меняться.
@@ -67,9 +67,9 @@
 - Содержимое страниц, cookie, формы и персональные данные не сохраняются.
 - https://github.com/kappamaag-crypto/SPKEFFA/releases/latest/download/PutevoiApp-Setup.exe: Небезопасный или неподтверждённый редирект
 - https://wa.me/79829059348: Небезопасный или неподтверждённый редирект
-- "Blank Universal": Недостаточно распознанных органических результатов (другая разметка или блокировка)
-- "Blank Universal" spk-effa.ru: Недостаточно распознанных органических результатов (другая разметка или блокировка)
-- "Blank Universal": Недостаточно распознанных органических результатов (другая разметка или блокировка)
-- "Blank Universal" spk-effa.ru: Недостаточно распознанных органических результатов (другая разметка или блокировка)
-- "Blank Universal": HTTP 302
-- "Blank Universal" spk-effa.ru: HTTP 302
+- "Blank Finish": Недостаточно распознанных органических результатов (другая разметка или блокировка)
+- "Blank Finish" spk-effa.ru: Недостаточно распознанных органических результатов (другая разметка или блокировка)
+- "Blank Finish": Недостаточно распознанных органических результатов (другая разметка или блокировка)
+- "Blank Finish" spk-effa.ru: Недостаточно распознанных органических результатов (другая разметка или блокировка)
+- "Blank Finish": HTTP 302
+- "Blank Finish" spk-effa.ru: HTTP 302
