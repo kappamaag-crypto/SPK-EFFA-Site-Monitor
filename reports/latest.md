@@ -1,6 +1,6 @@
 # QA-аудит spk-effa.ru — 2026-12-26
 
-Время Уфа: 2026-12-26T19:11:40.337181+05:00 (UTC+5)
+Время Уфа: 2026-12-26T21:30:53.689153+05:00 (UTC+5)
 Страницы: успешно 6/6; подтверждённые HTTP/PDF-ошибки: 0; непроверено: 8.
 
 ## Проверенные страницы
@@ -9,18 +9,18 @@
 - https://spk-effa.ru/ognezaschita/ — ok (HTTP 200)
 - https://spk-effa.ru/veksa/ — ok (HTTP 200)
 - https://spk-effa.ru/blank/finish.html — ok (HTTP 200)
-- https://spk-effa.ru/blank/tank-lp.html — ok (HTTP 200)
+- https://spk-effa.ru/ognezaschita/effa-a-01.html — ok (HTTP 200)
 
 ## Выбранные товары (ротация)
 - Blank Finish — https://spk-effa.ru/blank/finish.html; H1: True; совпадение H1: True; описание: True; характеристики: True; ценовой признак: False; CTA: КП/расчёт
-- Blank Tank LP — https://spk-effa.ru/blank/tank-lp.html; H1: True; совпадение H1: None; описание: True; характеристики: True; ценовой признак: False; CTA: КП/расчёт
+- ЭФФА А-01 — https://spk-effa.ru/ognezaschita/effa-a-01.html; H1: True; совпадение H1: True; описание: True; характеристики: True; ценовой признак: False; CTA: КП/расчёт
 
 ## PDF
 - https://spk-effa.ru/docs/blank/Blank_Finish.pdf — ok; HTTP 200; страницы: 4; тип: application/pdf
-- https://spk-effa.ru/docs/blank/Blank_Tank_LP.pdf — ok; HTTP 200; страницы: 5; тип: application/pdf
+- https://spk-effa.ru/docs/effa/EFFA_A-01.pdf — ok; HTTP 200; страницы: 1; тип: application/pdf
 
 ## Поисковая видимость: Bing, Google, Яндекс
-Случайный контрольный товар: **Blank Finish** — https://spk-effa.ru/blank/finish.html (проверка 1/2); кандидатов каталога: 28.
+Случайный контрольный товар: **Blank Finish** — https://spk-effa.ru/blank/finish.html (проверка 2/2); кандидатов каталога: 28.
 - **Bing** `"Blank Finish"` — unverified; позиция карточки: не установлена; другие страницы домена: []; ограничение: Недостаточно распознанных органических результатов (другая разметка или блокировка)
 - **Bing** `"Blank Finish" spk-effa.ru` — unverified; позиция карточки: не установлена; другие страницы домена: []; ограничение: Недостаточно распознанных органических результатов (другая разметка или блокировка)
 - **Google** `"Blank Finish"` — unverified; позиция карточки: не установлена; другие страницы домена: []; ограничение: Недостаточно распознанных органических результатов (другая разметка или блокировка)
@@ -59,7 +59,7 @@
 
 ## Предупреждения
 - https://spk-effa.ru/blank/finish.html: Изображение без содержательного alt
-- https://spk-effa.ru/blank/tank-lp.html: Изображение без содержательного alt
+- https://spk-effa.ru/ognezaschita/effa-a-01.html: Изображение без содержательного alt
 
 ## Ограничения и непроверенные элементы
 - Достоверность позиций ограничена публичной выдачей: регион и разметка могут меняться.
