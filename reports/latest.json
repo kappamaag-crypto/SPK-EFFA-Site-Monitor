@@ -1,8 +1,8 @@
 {
-  "timestamp_utc": "2026-12-27T10:13:47.915723+00:00",
-  "date_ufa": "2026-12-27",
+  "timestamp_utc": "2026-12-28T11:22:59.702320+00:00",
+  "date_ufa": "2026-12-28",
   "base": "https://spk-effa.ru",
-  "time_ufa": "2026-12-27T15:13:47.915723+05:00",
+  "time_ufa": "2026-12-28T16:22:59.702320+05:00",
   "checks": {
     "dns": "ok",
     "https_certificate": "ok",
@@ -90,14 +90,14 @@
       ]
     },
     {
-      "url": "https://spk-effa.ru/blank/one.html",
+      "url": "https://spk-effa.ru/ognezaschita/effa-01b.html",
       "status": "ok",
       "http_status": 200,
       "title_present": true,
       "h1_present": true,
       "h1_matches_known_product": null,
       "redirected_to": null,
-      "product_title": "Blank One",
+      "product_title": "ЭФФА 01Б",
       "breadcrumbs": true,
       "images": [
         {
@@ -108,7 +108,7 @@
           "lazy": false
         },
         {
-          "url": "https://spk-effa.ru/img/products/Blank%20One.jpg",
+          "url": "https://spk-effa.ru/img/products/%D0%AD%D0%A4%D0%A4%D0%90_01%D0%91.jpg",
           "alt_present": true,
           "complete": true,
           "loaded": true,
@@ -160,14 +160,6 @@
       "truncated": true
     },
     {
-      "url": "https://spk-effa.ru/blank/index.html",
-      "status": "ok",
-      "http_status": 200,
-      "final_url": "https://spk-effa.ru/blank/index.html",
-      "content_type": "text/html",
-      "truncated": true
-    },
-    {
       "url": "https://spk-effa.ru/blank/mio.html",
       "status": "ok",
       "http_status": 200,
@@ -180,6 +172,14 @@
       "status": "ok",
       "http_status": 200,
       "final_url": "https://spk-effa.ru/blank/obyekty.html",
+      "content_type": "text/html",
+      "truncated": true
+    },
+    {
+      "url": "https://spk-effa.ru/blank/one.html",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://spk-effa.ru/blank/one.html",
       "content_type": "text/html",
       "truncated": true
     },
@@ -248,14 +248,6 @@
       "truncated": true
     },
     {
-      "url": "https://spk-effa.ru/ognezaschita/effa-01b.html",
-      "status": "ok",
-      "http_status": 200,
-      "final_url": "https://spk-effa.ru/ognezaschita/effa-01b.html",
-      "content_type": "text/html",
-      "truncated": true
-    },
-    {
       "url": "https://spk-effa.ru/ognezaschita/effa-a-01-konstruktiv.html",
       "status": "ok",
       "http_status": 200,
@@ -308,6 +300,22 @@
       "status": "ok",
       "http_status": 200,
       "final_url": "https://spk-effa.ru/ognezaschita/effa-pu-026.html",
+      "content_type": "text/html",
+      "truncated": true
+    },
+    {
+      "url": "https://spk-effa.ru/ognezaschita/index.html",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://spk-effa.ru/ognezaschita/index.html",
+      "content_type": "text/html",
+      "truncated": true
+    },
+    {
+      "url": "https://spk-effa.ru/ognezaschita/obyekty.html",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://spk-effa.ru/ognezaschita/obyekty.html",
       "content_type": "text/html",
       "truncated": true
     },
@@ -422,13 +430,13 @@
   ],
   "pdfs": [
     {
-      "url": "https://spk-effa.ru/docs/blank/Blank_One.pdf",
+      "url": "https://spk-effa.ru/docs/effa/EFFA_01B.pdf",
       "status": "ok",
       "http_status": 200,
-      "final_url": "https://spk-effa.ru/docs/blank/Blank_One.pdf",
+      "final_url": "https://spk-effa.ru/docs/effa/EFFA_01B.pdf",
       "content_type": "application/pdf",
-      "bytes": 228684,
-      "pages": 4
+      "bytes": 158116,
+      "pages": 1
     },
     {
       "url": "https://spk-effa.ru/docs/veksa/VEKSA_PP_11.pdf",
@@ -459,11 +467,11 @@
       "settings": {
         "setlang": "ru-RU"
       },
-      "status": "unverified",
+      "status": "ok",
       "target_path": "/veksa/pp-11.html",
       "exact_product_position": null,
       "domain_positions": [],
-      "reason": "Недостаточно распознанных органических результатов (другая разметка или блокировка)"
+      "organic_results_count": 4
     },
     {
       "engine": "Google",
@@ -524,14 +532,14 @@
       "url": "https://spk-effa.ru/veksa/pp-11.html"
     },
     {
-      "name": "Blank One",
-      "url": "https://spk-effa.ru/blank/one.html"
+      "name": "ЭФФА 01Б",
+      "url": "https://spk-effa.ru/ognezaschita/effa-01b.html"
     }
   ],
   "control_product": {
     "name": "VEKSA PP 11",
     "url": "https://spk-effa.ru/veksa/pp-11.html",
-    "consecutive_runs": 1,
+    "consecutive_runs": 2,
     "source": "live_catalog"
   },
   "catalog_candidates_found": 28,
