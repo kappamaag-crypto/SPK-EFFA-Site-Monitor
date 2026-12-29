@@ -1,8 +1,8 @@
 {
-  "timestamp_utc": "2026-12-28T11:22:59.702320+00:00",
-  "date_ufa": "2026-12-28",
+  "timestamp_utc": "2026-12-29T10:54:57.331852+00:00",
+  "date_ufa": "2026-12-29",
   "base": "https://spk-effa.ru",
-  "time_ufa": "2026-12-28T16:22:59.702320+05:00",
+  "time_ufa": "2026-12-29T15:54:57.331852+05:00",
   "checks": {
     "dns": "ok",
     "https_certificate": "ok",
@@ -46,14 +46,14 @@
       "redirected_to": null
     },
     {
-      "url": "https://spk-effa.ru/veksa/pp-11.html",
+      "url": "https://spk-effa.ru/blank/dtm.html",
       "status": "ok",
       "http_status": 200,
       "title_present": true,
       "h1_present": true,
-      "h1_matches_known_product": true,
+      "h1_matches_known_product": null,
       "redirected_to": null,
-      "product_title": "VEKSA PP 11",
+      "product_title": "Blank DTM",
       "breadcrumbs": true,
       "images": [
         {
@@ -64,7 +64,7 @@
           "lazy": false
         },
         {
-          "url": "https://spk-effa.ru/img/products/Veksa-floor.jpg",
+          "url": "https://spk-effa.ru/img/products/Blank%20DTM.jpg",
           "alt_present": true,
           "complete": true,
           "loaded": true,
@@ -90,14 +90,14 @@
       ]
     },
     {
-      "url": "https://spk-effa.ru/ognezaschita/effa-01b.html",
+      "url": "https://spk-effa.ru/blank/universal.html",
       "status": "ok",
       "http_status": 200,
       "title_present": true,
       "h1_present": true,
-      "h1_matches_known_product": null,
+      "h1_matches_known_product": true,
       "redirected_to": null,
-      "product_title": "ЭФФА 01Б",
+      "product_title": "Blank Universal",
       "breadcrumbs": true,
       "images": [
         {
@@ -108,7 +108,7 @@
           "lazy": false
         },
         {
-          "url": "https://spk-effa.ru/img/products/%D0%AD%D0%A4%D0%A4%D0%90_01%D0%91.jpg",
+          "url": "https://spk-effa.ru/img/products/Blank%20Universal.jpg",
           "alt_present": true,
           "complete": true,
           "loaded": true,
@@ -136,14 +136,6 @@
   ],
   "links": [
     {
-      "url": "https://spk-effa.ru/blank/dtm.html",
-      "status": "ok",
-      "http_status": 200,
-      "final_url": "https://spk-effa.ru/blank/dtm.html",
-      "content_type": "text/html",
-      "truncated": true
-    },
-    {
       "url": "https://spk-effa.ru/blank/finish.html",
       "status": "ok",
       "http_status": 200,
@@ -156,6 +148,14 @@
       "status": "ok",
       "http_status": 200,
       "final_url": "https://spk-effa.ru/blank/hp.html",
+      "content_type": "text/html",
+      "truncated": true
+    },
+    {
+      "url": "https://spk-effa.ru/blank/index.html",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://spk-effa.ru/blank/index.html",
       "content_type": "text/html",
       "truncated": true
     },
@@ -208,14 +208,6 @@
       "truncated": true
     },
     {
-      "url": "https://spk-effa.ru/blank/universal.html",
-      "status": "ok",
-      "http_status": 200,
-      "final_url": "https://spk-effa.ru/blank/universal.html",
-      "content_type": "text/html",
-      "truncated": true
-    },
-    {
       "url": "https://spk-effa.ru/blank/zinc.html",
       "status": "ok",
       "http_status": 200,
@@ -244,6 +236,14 @@
       "status": "ok",
       "http_status": 200,
       "final_url": "https://spk-effa.ru/ognezaschita/effa-01-voda.html",
+      "content_type": "text/html",
+      "truncated": true
+    },
+    {
+      "url": "https://spk-effa.ru/ognezaschita/effa-01b.html",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://spk-effa.ru/ognezaschita/effa-01b.html",
       "content_type": "text/html",
       "truncated": true
     },
@@ -304,22 +304,6 @@
       "truncated": true
     },
     {
-      "url": "https://spk-effa.ru/ognezaschita/index.html",
-      "status": "ok",
-      "http_status": 200,
-      "final_url": "https://spk-effa.ru/ognezaschita/index.html",
-      "content_type": "text/html",
-      "truncated": true
-    },
-    {
-      "url": "https://spk-effa.ru/ognezaschita/obyekty.html",
-      "status": "ok",
-      "http_status": 200,
-      "final_url": "https://spk-effa.ru/ognezaschita/obyekty.html",
-      "content_type": "text/html",
-      "truncated": true
-    },
-    {
       "url": "https://spk-effa.ru/privacy.html",
       "status": "ok",
       "http_status": 200,
@@ -360,18 +344,18 @@
       "truncated": true
     },
     {
-      "url": "https://spk-effa.ru/veksa/index.html",
-      "status": "ok",
-      "http_status": 200,
-      "final_url": "https://spk-effa.ru/veksa/index.html",
-      "content_type": "text/html",
-      "truncated": true
-    },
-    {
       "url": "https://spk-effa.ru/veksa/ispytaniya.html",
       "status": "ok",
       "http_status": 200,
       "final_url": "https://spk-effa.ru/veksa/ispytaniya.html",
+      "content_type": "text/html",
+      "truncated": true
+    },
+    {
+      "url": "https://spk-effa.ru/veksa/pp-11.html",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://spk-effa.ru/veksa/pp-11.html",
       "content_type": "text/html",
       "truncated": true
     },
@@ -430,97 +414,97 @@
   ],
   "pdfs": [
     {
-      "url": "https://spk-effa.ru/docs/effa/EFFA_01B.pdf",
+      "url": "https://spk-effa.ru/docs/blank/Blank_DTM.pdf",
       "status": "ok",
       "http_status": 200,
-      "final_url": "https://spk-effa.ru/docs/effa/EFFA_01B.pdf",
+      "final_url": "https://spk-effa.ru/docs/blank/Blank_DTM.pdf",
       "content_type": "application/pdf",
-      "bytes": 158116,
-      "pages": 1
+      "bytes": 1035267,
+      "pages": 5
     },
     {
-      "url": "https://spk-effa.ru/docs/veksa/VEKSA_PP_11.pdf",
+      "url": "https://spk-effa.ru/docs/blank/Blank_Universal.pdf",
       "status": "ok",
       "http_status": 200,
-      "final_url": "https://spk-effa.ru/docs/veksa/VEKSA_PP_11.pdf",
+      "final_url": "https://spk-effa.ru/docs/blank/Blank_Universal.pdf",
       "content_type": "application/pdf",
-      "bytes": 179026,
-      "pages": 3
+      "bytes": 660596,
+      "pages": 5
     }
   ],
   "search": [
     {
       "engine": "Bing",
-      "query": "\"VEKSA PP 11\"",
+      "query": "\"Blank DTM\"",
       "settings": {
         "setlang": "ru-RU"
       },
       "status": "unverified",
-      "target_path": "/veksa/pp-11.html",
+      "target_path": "/blank/dtm.html",
       "exact_product_position": null,
       "domain_positions": [],
       "reason": "Недостаточно распознанных органических результатов (другая разметка или блокировка)"
     },
     {
       "engine": "Bing",
-      "query": "\"VEKSA PP 11\" spk-effa.ru",
+      "query": "\"Blank DTM\" spk-effa.ru",
       "settings": {
         "setlang": "ru-RU"
       },
-      "status": "ok",
-      "target_path": "/veksa/pp-11.html",
-      "exact_product_position": null,
-      "domain_positions": [],
-      "organic_results_count": 4
-    },
-    {
-      "engine": "Google",
-      "query": "\"VEKSA PP 11\"",
-      "settings": {
-        "hl": "ru",
-        "gl": "ru",
-        "num": "10"
-      },
       "status": "unverified",
-      "target_path": "/veksa/pp-11.html",
+      "target_path": "/blank/dtm.html",
       "exact_product_position": null,
       "domain_positions": [],
       "reason": "Недостаточно распознанных органических результатов (другая разметка или блокировка)"
     },
     {
       "engine": "Google",
-      "query": "\"VEKSA PP 11\" spk-effa.ru",
+      "query": "\"Blank DTM\"",
       "settings": {
         "hl": "ru",
         "gl": "ru",
         "num": "10"
       },
       "status": "unverified",
-      "target_path": "/veksa/pp-11.html",
+      "target_path": "/blank/dtm.html",
+      "exact_product_position": null,
+      "domain_positions": [],
+      "reason": "Недостаточно распознанных органических результатов (другая разметка или блокировка)"
+    },
+    {
+      "engine": "Google",
+      "query": "\"Blank DTM\" spk-effa.ru",
+      "settings": {
+        "hl": "ru",
+        "gl": "ru",
+        "num": "10"
+      },
+      "status": "unverified",
+      "target_path": "/blank/dtm.html",
       "exact_product_position": null,
       "domain_positions": [],
       "reason": "Недостаточно распознанных органических результатов (другая разметка или блокировка)"
     },
     {
       "engine": "Яндекс",
-      "query": "\"VEKSA PP 11\"",
+      "query": "\"Blank DTM\"",
       "settings": {
         "lr": "172"
       },
       "status": "unverified",
-      "target_path": "/veksa/pp-11.html",
+      "target_path": "/blank/dtm.html",
       "exact_product_position": null,
       "domain_positions": [],
       "reason": "HTTP 302"
     },
     {
       "engine": "Яндекс",
-      "query": "\"VEKSA PP 11\" spk-effa.ru",
+      "query": "\"Blank DTM\" spk-effa.ru",
       "settings": {
         "lr": "172"
       },
       "status": "unverified",
-      "target_path": "/veksa/pp-11.html",
+      "target_path": "/blank/dtm.html",
       "exact_product_position": null,
       "domain_positions": [],
       "reason": "HTTP 302"
@@ -528,18 +512,18 @@
   ],
   "selected_products": [
     {
-      "name": "VEKSA PP 11",
-      "url": "https://spk-effa.ru/veksa/pp-11.html"
+      "name": "Blank DTM",
+      "url": "https://spk-effa.ru/blank/dtm.html"
     },
     {
-      "name": "ЭФФА 01Б",
-      "url": "https://spk-effa.ru/ognezaschita/effa-01b.html"
+      "name": "Blank Universal",
+      "url": "https://spk-effa.ru/blank/universal.html"
     }
   ],
   "control_product": {
-    "name": "VEKSA PP 11",
-    "url": "https://spk-effa.ru/veksa/pp-11.html",
-    "consecutive_runs": 2,
+    "name": "Blank DTM",
+    "url": "https://spk-effa.ru/blank/dtm.html",
+    "consecutive_runs": 1,
     "source": "live_catalog"
   },
   "catalog_candidates_found": 28,
@@ -660,42 +644,42 @@
     "serp": [
       {
         "engine": "Bing",
-        "query": "\"VEKSA PP 11\"",
+        "query": "\"Blank DTM\"",
         "old_position": null,
         "new_position": null,
         "change": null
       },
       {
         "engine": "Bing",
-        "query": "\"VEKSA PP 11\" spk-effa.ru",
+        "query": "\"Blank DTM\" spk-effa.ru",
         "old_position": null,
         "new_position": null,
         "change": null
       },
       {
         "engine": "Google",
-        "query": "\"VEKSA PP 11\"",
+        "query": "\"Blank DTM\"",
         "old_position": null,
         "new_position": null,
         "change": null
       },
       {
         "engine": "Google",
-        "query": "\"VEKSA PP 11\" spk-effa.ru",
+        "query": "\"Blank DTM\" spk-effa.ru",
         "old_position": null,
         "new_position": null,
         "change": null
       },
       {
         "engine": "Яндекс",
-        "query": "\"VEKSA PP 11\"",
+        "query": "\"Blank DTM\"",
         "old_position": null,
         "new_position": null,
         "change": null
       },
       {
         "engine": "Яндекс",
-        "query": "\"VEKSA PP 11\" spk-effa.ru",
+        "query": "\"Blank DTM\" spk-effa.ru",
         "old_position": null,
         "new_position": null,
         "change": null
