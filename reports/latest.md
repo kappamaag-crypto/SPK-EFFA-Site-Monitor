@@ -1,6 +1,6 @@
-# QA-аудит spk-effa.ru — 2026-12-29
+# QA-аудит spk-effa.ru — 2026-12-30
 
-Время Уфа: 2026-12-29T15:54:57.331852+05:00 (UTC+5)
+Время Уфа: 2026-12-30T15:40:59.392695+05:00 (UTC+5)
 Страницы: успешно 6/6; подтверждённые HTTP/PDF-ошибки: 0; непроверено: 8.
 
 ## Проверенные страницы
@@ -9,18 +9,18 @@
 - https://spk-effa.ru/ognezaschita/ — ok (HTTP 200)
 - https://spk-effa.ru/veksa/ — ok (HTTP 200)
 - https://spk-effa.ru/blank/dtm.html — ok (HTTP 200)
-- https://spk-effa.ru/blank/universal.html — ok (HTTP 200)
+- https://spk-effa.ru/ognezaschita/effa-pu-026.html — ok (HTTP 200)
 
 ## Выбранные товары (ротация)
 - Blank DTM — https://spk-effa.ru/blank/dtm.html; H1: True; совпадение H1: None; описание: True; характеристики: True; ценовой признак: False; CTA: КП/расчёт
-- Blank Universal — https://spk-effa.ru/blank/universal.html; H1: True; совпадение H1: True; описание: True; характеристики: True; ценовой признак: False; CTA: КП/расчёт
+- ЭФФА ПУ-026 — https://spk-effa.ru/ognezaschita/effa-pu-026.html; H1: True; совпадение H1: None; описание: True; характеристики: True; ценовой признак: False; CTA: КП/расчёт
 
 ## PDF
 - https://spk-effa.ru/docs/blank/Blank_DTM.pdf — ok; HTTP 200; страницы: 5; тип: application/pdf
-- https://spk-effa.ru/docs/blank/Blank_Universal.pdf — ok; HTTP 200; страницы: 5; тип: application/pdf
+- https://spk-effa.ru/docs/effa/%D0%A2%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D1%82_%D0%AD%D0%A4%D0%A4%D0%90_%D0%9F%D0%A3_026.pdf — ok; HTTP 200; страницы: 2; тип: application/pdf
 
 ## Поисковая видимость: Bing, Google, Яндекс
-Случайный контрольный товар: **Blank DTM** — https://spk-effa.ru/blank/dtm.html (проверка 1/2); кандидатов каталога: 28.
+Случайный контрольный товар: **Blank DTM** — https://spk-effa.ru/blank/dtm.html (проверка 2/2); кандидатов каталога: 28.
 - **Bing** `"Blank DTM"` — unverified; позиция карточки: не установлена; другие страницы домена: []; ограничение: Недостаточно распознанных органических результатов (другая разметка или блокировка)
 - **Bing** `"Blank DTM" spk-effa.ru` — unverified; позиция карточки: не установлена; другие страницы домена: []; ограничение: Недостаточно распознанных органических результатов (другая разметка или блокировка)
 - **Google** `"Blank DTM"` — unverified; позиция карточки: не установлена; другие страницы домена: []; ограничение: Недостаточно распознанных органических результатов (другая разметка или блокировка)
@@ -59,7 +59,7 @@
 
 ## Предупреждения
 - https://spk-effa.ru/blank/dtm.html: Изображение без содержательного alt
-- https://spk-effa.ru/blank/universal.html: Изображение без содержательного alt
+- https://spk-effa.ru/ognezaschita/effa-pu-026.html: Изображение без содержательного alt
 
 ## Ограничения и непроверенные элементы
 - Достоверность позиций ограничена публичной выдачей: регион и разметка могут меняться.
