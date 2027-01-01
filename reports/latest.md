@@ -1,6 +1,6 @@
-# QA-аудит spk-effa.ru — 2026-12-31
+# QA-аудит spk-effa.ru — 2027-01-01
 
-Время Уфа: 2026-12-31T15:48:24.189663+05:00 (UTC+5)
+Время Уфа: 2027-01-01T15:59:36.870055+05:00 (UTC+5)
 Страницы: успешно 6/6; подтверждённые HTTP/PDF-ошибки: 0; непроверено: 8.
 
 ## Проверенные страницы
@@ -9,17 +9,18 @@
 - https://spk-effa.ru/ognezaschita/ — ok (HTTP 200)
 - https://spk-effa.ru/veksa/ — ok (HTTP 200)
 - https://spk-effa.ru/veksa/ep-20.html — ok (HTTP 200)
-- https://spk-effa.ru/blank/sistemy-pokrytiy.html — ok (HTTP 200)
+- https://spk-effa.ru/veksa/pp-11.html — ok (HTTP 200)
 
 ## Выбранные товары (ротация)
 - VEKSA EP 20 — https://spk-effa.ru/veksa/ep-20.html; H1: True; совпадение H1: None; описание: True; характеристики: True; ценовой признак: False; CTA: КП/расчёт
-- Системы покрытий Blank — https://spk-effa.ru/blank/sistemy-pokrytiy.html; H1: True; совпадение H1: None; описание: True; характеристики: True; ценовой признак: False; CTA: не обнаружены
+- VEKSA PP 11 — https://spk-effa.ru/veksa/pp-11.html; H1: True; совпадение H1: True; описание: True; характеристики: True; ценовой признак: False; CTA: КП/расчёт
 
 ## PDF
 - https://spk-effa.ru/docs/veksa/VEKSA_EP_20.pdf — ok; HTTP 200; страницы: 4; тип: application/pdf
+- https://spk-effa.ru/docs/veksa/VEKSA_PP_11.pdf — ok; HTTP 200; страницы: 3; тип: application/pdf
 
 ## Поисковая видимость: Bing, Google, Яндекс
-Случайный контрольный товар: **VEKSA EP 20** — https://spk-effa.ru/veksa/ep-20.html (проверка 1/2); кандидатов каталога: 28.
+Случайный контрольный товар: **VEKSA EP 20** — https://spk-effa.ru/veksa/ep-20.html (проверка 2/2); кандидатов каталога: 28.
 - **Bing** `"VEKSA EP 20"` — unverified; позиция карточки: не установлена; другие страницы домена: []; ограничение: Недостаточно распознанных органических результатов (другая разметка или блокировка)
 - **Bing** `"VEKSA EP 20" spk-effa.ru` — unverified; позиция карточки: не установлена; другие страницы домена: []; ограничение: Недостаточно распознанных органических результатов (другая разметка или блокировка)
 - **Google** `"VEKSA EP 20"` — unverified; позиция карточки: не установлена; другие страницы домена: []; ограничение: Недостаточно распознанных органических результатов (другая разметка или блокировка)
@@ -58,7 +59,7 @@
 
 ## Предупреждения
 - https://spk-effa.ru/veksa/ep-20.html: Изображение без содержательного alt
-- https://spk-effa.ru/blank/sistemy-pokrytiy.html: Изображение без содержательного alt
+- https://spk-effa.ru/veksa/pp-11.html: Изображение без содержательного alt
 
 ## Ограничения и непроверенные элементы
 - Достоверность позиций ограничена публичной выдачей: регион и разметка могут меняться.
